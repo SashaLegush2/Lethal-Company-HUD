@@ -48,9 +48,9 @@
 		"Frame.FocusTransitionEffectTime"					"0.2"
 		"Frame.TransitionEffectTime"						"0.2"
 		"Frame.AutoSnapRange"								"0"
-		"FrameGrip.Color1"									"0 0 0 200"
-		"FrameGrip.Color2"									"0 0 0 196"
-		"FrameTitleButton.FgColor"							"0 0 0 220"
+		"FrameGrip.Color1"									"0 0 0 0"
+		"FrameGrip.Color2"									"0 0 0 0"
+		"FrameTitleButton.FgColor"							"0 0 0 0"
 		"FrameTitleButton.BgColor"							"Blank"
 		"FrameTitleButton.DisabledFgColor"					"255 255 255 192"
 		"FrameTitleButton.DisabledBgColor"					"Blank"
@@ -80,18 +80,18 @@
 		"ListPanel.TextBgColor"								"Blank"
 		"ListPanel.BgColor"									"Blank"
 		"ListPanel.SelectedTextColor"						"Black"
-		"ListPanel.SelectedBgColor"							"Orange"
+		"ListPanel.SelectedBgColor"							"Blank"
 		"ListPanel.SelectedOutOfFocusBgColor"				"255 155 0 128"
 		"ListPanel.EmptyListInfoTextColor"					"White"
 
 		"Menu.TextColor"									"White"
-		"Menu.BgColor"										"0 0 0 200"
+		"Menu.BgColor"										"0 0 0 0"
 		"Menu.ArmedTextColor"								"Black"
-		"Menu.ArmedBgColor"									"Orange"
+		"Menu.ArmedBgColor"									"Blank"
 		"Menu.TextInset"									"6"
 
 		"Panel.FgColor"										"Blank"
-		"Panel.BgColor"										"0 0 0 200"
+		"Panel.BgColor"										"0 0 0 0"
 
 		"ProgressBar.FgColor"								"White"
 		"ProgressBar.BgColor"								"Blank"
@@ -106,7 +106,7 @@
 		"RichText.TextColor"								"White"
 		"RichText.BgColor"									"Blank"
 		"RichText.SelectedTextColor"						"Black"
-		"RichText.SelectedBgColor"							"160 165 170 255"
+		"RichText.SelectedBgColor"							"160 165 170 0"
 
 		"ScrollBar.Wide"									"5"
 
@@ -127,9 +127,9 @@
 		"SectionedListPanel.BrightTextColor"				"White"
 		"SectionedListPanel.BgColor"						"Blank"
 		"SectionedListPanel.SelectedTextColor"				"Black"
-		"SectionedListPanel.SelectedBgColor"				"Orange"
+		"SectionedListPanel.SelectedBgColor"				"Blank"
 		"SectionedListPanel.OutOfFocusSelectedTextColor"	"Black"
-		"SectionedListPanel.OutOfFocusSelectedBgColor"		"255 155 0 128"
+		"SectionedListPanel.OutOfFocusSelectedBgColor"		"255 155 0 0"
 
 		"Slider.NobColor"									"White"
 		"Slider.TextColor"									"White"
@@ -143,14 +143,14 @@
 		"TextEntry.DisabledTextColor"						"White"
 		"TextEntry.DisabledBgColor"							"Blank"
 		"TextEntry.SelectedTextColor"						"Black"
-		"TextEntry.SelectedBgColor"							"160 165 170 255"
-		"TextEntry.OutOfFocusSelectedBgColor"				"160 165 170 255"
+		"TextEntry.SelectedBgColor"							"160 165 170 0"
+		"TextEntry.OutOfFocusSelectedBgColor"				"160 165 170 0"
 		"TextEntry.FocusEdgeColor"							"0 0 0 200"
 
 		"ToggleButton.SelectedTextColor"					"White"
 
 		"Tooltip.TextColor"									"0 0 0 200"
-		"Tooltip.BgColor"									"Orange"
+		"Tooltip.BgColor"									"Blank"
 
 		"TreeView.BgColor"									"Blank"
 

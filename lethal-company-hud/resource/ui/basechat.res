@@ -4,16 +4,16 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"HudChat"
-		"xpos"										"2"
-		"ypos"										"20"
+		"xpos"										"40"
+		"ypos"										"r240"
 		"zpos"										"9"
-		"wide"										"260"
-		"tall"										"120"
+		"wide"										"130"
+		"tall"										"200"
 		"visible"									"1"
 		"enabled"									"1"
-		"paintbackground"							"1"
-		"PaintBackgroundType"						"2"
-		"bgcolor_override"							"0 0 0 255"
+		"paintbackground"							"0"
+		"PaintBackgroundType"						"0"
+		"bgcolor_override"							"0 0 0 0"
 	}
 
 	"ChatInputLine"
@@ -22,7 +22,7 @@
 		"fieldName"									"ChatInputLine"
 		"xpos"										"5"
 		"ypos"										"rs1-2"
-		"wide"										"235"
+		"wide"										"115"
 		"tall"										"2"
 		"visible"									"1"
 		"enabled"									"1"
@@ -46,7 +46,7 @@
 		"textAlignment"								"center"
 		"font"										"Marlett"
 
-		"paintbackground"							"1"
+		"paintbackground"							"0"
 		"paintborder"								"0"
 
 		"defaultBgColor_override"					"0 0 0 125"
@@ -64,8 +64,8 @@
 		"fieldName"									"HudChatHistory"
 		"xpos"										"0"
 		"ypos"										"0"
-		"wide"										"260"
-		"tall"										"75"
+		"wide"										"130"
+		"tall"										"200"
 		"wrap"										"1"
 		"visible"									"1"
 		"enabled"									"1"
@@ -74,7 +74,5 @@
 		"font"										"DefaultVerySmall"
 		"maxchars"									"-1"
 		"proportionaltoparent"						"1"
-		"PaintBackgroundType"						"2"
-		"RoundedCorners"							"3"
 	}
 }
