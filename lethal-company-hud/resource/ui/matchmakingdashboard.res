@@ -1,4 +1,4 @@
-"Resource/UI/MatchMakingDashboard.res"
+"resource/ui/matchmakingdashboard.res"
 {
 	"MMDashboard"
 	{
@@ -37,19 +37,19 @@
 			"ControlName"		"ImagePanel"
 			"fieldName"		"Gradient"
 			"xpos"		"0"
-			"ypos"		"0"
-			"wide"		"0"
-			"tall"		"0"
+			"ypos"		"9999"
+			"wide"		"p0.5"
+			"tall"		"f6"
 			"zpos"	"0"
-			"visible"		"1"
-			"enabled"		"1"
+			"visible"		"0"
+			"enabled"		"0"
 			"rotation"		"2"
 			"proportionaltoparent"	"1"
 			"scaleimage"	"1"
 			"mouseinputenabled"	"0"
-			"alpha"		"0"
+			"alpha"		"100"
 
-			"image"		"replay/thumbnails/blank"
+			"image"		"gradient_pure_black"
 		}
 
 		"BGPanel"
@@ -57,11 +57,13 @@
 			"ControlName"	"EditablePanel"
 			"fieldName"		"BGPanel"
 			"xpos"			"cs-0.5"
-			"ypos"			"0"
+			"ypos"			"9999"
 			"zpos"			"-1"
 			"wide"			"p1.1"
 			"tall"			"f5"
 			"visible"		"1"
+			"PaintBackgroundType"	"2"
+			"border"		"ReplayDefaultBorder"
 			"proportionaltoparent"	"1"
 		}
 
@@ -70,11 +72,13 @@
 			"ControlName"	"EditablePanel"
 			"fieldName"		"OuterShadow"
 			"xpos"			"cs-0.5"
-			"ypos"			"cs-0.5"
+			"ypos"			"9999"
 			"zpos"			"-2"
 			"wide"			"p1.1"
 			"tall"			"p1"
 			"visible"		"1"
+			"PaintBackgroundType"	"2"
+			"border"		"OuterShadowBorder"
 			"proportionaltoparent"	"1"
 		}
 
@@ -276,6 +280,8 @@
 				"tall"			"f0"
 				"visible"		"1"
 				"proportionaltoparent"	"1"
+
+				"border"		"OuterShadowBorderThin"
 			}
 
 			"BGPanel"
@@ -289,6 +295,8 @@
 				"tall"			"f4"
 				"visible"		"1"
 				"proportionaltoparent"	"1"
+
+				"border"		"ReplayDefaultBorder"
 			}
 
 			"QueueLogoButton"
@@ -580,14 +588,13 @@
 			"ControlName"	"CExImageButton"
 			"fieldName"		"QuitButton"
 			"xpos"			"rs1"
-			"ypos"			"0"
+			"ypos"			"9999"
 			"zpos"			"100"
 			"wide"			"0"
-			"tall"			"0"
+			"tall"			"f6"
 			"autoResize"	"0"
-			"pinCorner"		"3"
-			"visible"		"0"
-			"enabled"		"0"
+			"visible"		"1"
+			"enabled"		"1"
 			"tabPosition"	"0"
 			"font"			"HudFontSmallBold"
 			"textAlignment"	"west"
@@ -642,7 +649,7 @@
 			"wide"			"0"
 			"wide"			"0" [!$POSIX]
 			"wide"			"0" [$POSIX]
-			"tall"			"0"
+			"tall"			"f6"
 			"autoResize"	"0"
 			"pinCorner"		"3"
 			"visible"		"1"
@@ -702,7 +709,7 @@
 			"zpos"			"100"
 			"wide"			"0" [!$POSIX]
 			"wide"			"0" [$POSIX]
-			"tall"			"0"
+			"tall"			"f6"
 			"autoResize"	"0"
 			"pinCorner"		"3"
 			"visible"		"0"
@@ -752,22 +759,80 @@
 			}
 		}
 
-		"FindAGameButton"
+			"FindAGameButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"FindAGameButton"
+				"xpos"			"rs1-31"
+				"ypos"			"0"
+				"zpos"			"100"
+				"wide"			"0"
+				"tall"			"f6"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"font"			"HudFontSmallBold"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"Command"		"find_game"
+				"proportionaltoparent"	"1"
+				"labeltext"		""
+				"mouseinputenabled"	"1"
+				"keyboardinputenabled"	"0"
+				"actionsignallevel"	"2"
+				"roundedcorners"	"1"
+				"textinsety"	"5"
+				"textinsetx"	"25"
+				"use_proportional_insets"	"1"
+
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
+				"sound_armed"	"UI/buttonrollover.wav"
+				"paintborder"	"0"
+				"paintbackground"		"0"
+
+				"defaultFgColor_override" "HudWhite"
+				"armedFgColor_override" "HudWhite"
+				"image_drawcolor"	"200 200 200 255"
+				"image_armedcolor"	"255 255 255 255"
+
+				"SubImage"
+				{
+					"ControlName"	"ImagePanel"
+					"fieldName"		"SubImage"
+					"xpos"			"6"
+					"ypos"			"10"
+					"zpos"			"1"
+					"wide"			"14"
+					"tall"			"14"
+					"visible"		"1"
+					"enabled"		"1"
+					"scaleImage"	"1"
+					"proportionaltoparent"	"1"
+					"image"			"glyph_multiplayer"
+					"drawcolor_override" "TanLight"
+				}
+			}
+		}
+		
+		"C_FindAGameButton"
 		{
-			"ControlName"	"CExImageButton"
-			"fieldName"		"FindAGameButton"
-			"xpos"			"rs1-31"
-			"ypos"			"0"
-			"zpos"			"100"
-			"wide"			"25" [!$POSIX]
-			"wide"			"27" [$POSIX]
-			"tall"			"28"
+			"ControlName"	"Button"
+			"fieldName"		"C_FindAGameButton"
+			"xpos"			"c-240"
+			"ypos"			"c-10"
+			"zpos"			"112"
+			"wide"			"20"
+			"tall"			"20"
 			"autoResize"	"0"
 			"pinCorner"		"3"
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"	"0"
-			"font"			"HudFontSmallBold"
+			"font"			"Raider24"
 			"textAlignment"	"west"
 			"dulltext"		"0"
 			"brighttext"	"0"
@@ -777,38 +842,46 @@
 			"mouseinputenabled"	"1"
 			"keyboardinputenabled"	"0"
 			"actionsignallevel"	"2"
-			"roundedcorners"	"1"
-			"textinsety"	"2.5"
-			"textinsetx"	"26"
 			"use_proportional_insets"	"1"
 
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
+			"sound_armed"	"UI/buttonrollover.wav"
+			"paintborder"	"0"
+			"paintbackground"		"1"
+			"bgcolor_override"	"Blank"
+		}
 
-			"armedBgColor_override"		"CreditsGreen"
-			"defaultBgColor_override"	"GreenSolid"
-
-			"defaultFgColor_override" "TanLight"
-			"armedFgColor_override" "TanLight"
-			"image_drawcolor"	"235 226 202 255"
-			"image_armedcolor"	"235 226 202 255"
-
-			"SubImage"
-			{
-				"ControlName"	"ImagePanel"
-				"fieldName"		"SubImage"
-				"xpos"			"6"
-				"ypos"			"10"
-				"zpos"			"1"
-				"wide"			"14"
-				"tall"			"14"
-				"visible"		"1"
-				"enabled"		"1"
-				"scaleImage"	"1"
-				"proportionaltoparent"	"1"
-				"image"			"glyph_multiplayer"
-				"drawcolor_override" "TanLight"
-			}
+		"FindAGameImage"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"FindAGameImage"
+			"xpos"			"c-240"
+			"ypos"			"7"
+			"zpos"			"113"
+			"wide"			"22"
+			"tall"			"22"
+			"visible"		"1"
+			"enabled"		"1"
+			"scaleImage"	"1"
+			"proportionaltoparent" "1"
+			"image"			"replay/thumbnails/casualimage"
+			"mouseinputenabled"	"0"
+		}
+		
+		"mmdashboardbg"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"mmdashboardbg"
+			"xpos"			"0"
+			"ypos"			"0"
+			"zpos"			"-1"
+			"wide"			"210"
+			"tall"			"30"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			"replay/thumbnails/partybg"
+			"scaleImage"	"1"
 		}
 	}
 }

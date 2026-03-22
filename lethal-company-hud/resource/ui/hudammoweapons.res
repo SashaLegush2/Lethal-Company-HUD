@@ -130,6 +130,26 @@
 
 		"pin_to_sibling"							"AmmoNoClip"
 	}
+	"AmmoDivider"
+	{
+		"ControlName"								"CExLabel"
+		"fieldName"									"AmmoDivider"
+		"xpos"										"-20"
+		"ypos"										"0"
+		"zpos"										"5"
+		"wide"										"80"
+		"tall"										"40"
+		"visible"									"0"
+		"enabled"									"1"
+		"textAlignment"								"center"
+		"labelText"									"|"
+		"font"										"HudFontSmall"
+		"fgcolor"									"White"
+
+		"pin_to_sibling"							"AmmoAnchor"
+		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
+		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
+	}
 	"AmmoLabel"
 	{
 		"ControlName"								"CExLabel"

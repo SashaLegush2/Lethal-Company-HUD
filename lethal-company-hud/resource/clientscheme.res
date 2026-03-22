@@ -186,6 +186,7 @@
 		"UpgradeDisabledBg"									"0 0 0 255"
 
 		"LethalCompanyOrange"								"217 69 8 255"
+		"LethalCompanyBrightOrange"							"255 112 1 255"
 		"LethalCompanyGreen"								"40 209 56 255"
 	}
 	"BaseSettings"
@@ -1715,6 +1716,25 @@
 			"Right"		{ "1" { "color" "QuestMap_ActiveOrange" } "2" { "color" "QuestMap_ActiveOrange" } }
 			"Top"		{ "1" { "color" "QuestMap_ActiveOrange" } "2" { "color" "QuestMap_ActiveOrange" } }
 			"Bottom"	{ "1" { "color" "QuestMap_ActiveOrange" } "2" { "color" "QuestMap_ActiveOrange" } }
+		}
+		"LethalGreen"
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+			
+			"image"					"replay/thumbnails/lethalborder_green"
+			"src_corner_height"		"14"				// pixels inside the image
+			"src_corner_width"		"14"
+				
+			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"8"
+		}
+		"LethalBallCarrier"
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+			
+			"image"					"replay/thumbnails/carrierpanel"
 		}
 	}
 	//===========================================================================================================================================================================

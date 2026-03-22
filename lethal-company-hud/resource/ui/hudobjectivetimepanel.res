@@ -4,8 +4,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"ServerTimeLimitLabel"
-		"xpos"										"cs-0.5"
-		"ypos"										"14"
+		"xpos"										"9999"
+		"ypos"										"9999"
 		"zpos"										"3"
 		"wide"										"f0"
 		"tall"										"12"
@@ -15,7 +15,7 @@
 		"labelText"									"%servertimeleft%"
 		"textAlignment"								"center"
 		"font"										"HudFontSmallestShadow"
-		"fgcolor"									"White"
+		"fgcolor"									"LethalCompanyOrange"
 
 		"if_mvm"
 		{

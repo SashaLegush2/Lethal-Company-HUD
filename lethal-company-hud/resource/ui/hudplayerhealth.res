@@ -30,23 +30,23 @@
 		"zpos"			"4"
 		"wide"			"92"
 		"tall"			"92"
-		"visible"		"1"
-		"enabled"		"1"
+		"visible"		"0"
+		"enabled"		"0"
 		"scaleImage"	"1"	
 	}		
 	"PlayerStatusHealthImageBG"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"PlayerStatusHealthImageBG"
-		"xpos"			"65"
+		"xpos"			"85"
 		"xpos_minmode"	"58"
-		"ypos"			"21"
-		"zpos"			"3"
-		"wide"			"100"
-		"tall"			"100"
+		"ypos"			"20"
+		"zpos"			"0"
+		"wide"			"55"
+		"tall"			"110"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"../hud/health_bg"
+		"image"			"replay/thumbnails/health_cross"
 		"scaleImage"	"1"	
 	}	
 	"classmodelpanelBG"
@@ -103,45 +103,35 @@
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
 		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
 	}
-	"PlayerStatusHealthBonusImage"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"PlayerStatusHealthBonusImage"
-		"xpos"			"68"	[$WIN32]
-		"xpos_minmode"	"65"	[$WIN32]
-		"xpos"			"83"	[$X360]
-		"ypos"			"9999"	[$WIN32]
-		"ypos_minmode"	"9999"	[$WIN32]
-		"ypos"			"43"	[$X360]
-		"zpos"			"2"
-		"wide"			"0"	[$WIN32]
-		"wide_minmode"	"0"	[$WIN32]
-		"wide"			"0"	[$X360]
-		"tall"			"0"	[$WIN32]
-		"tall_minmode"	"0"	[$WIN32]
-		"tall"			"0"	[$X360]
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"../hud/health_over_bg"
-		"scaleImage"	"1"	
-	}
+    "PlayerStatusHealthBonusImage"
+    {
+        "ControlName"                                  "ImagePanel"
+        "fieldName"                                      "PlayerStatusHealthBonusImage"
+        "xpos"                                          "99999"
+        "wide"                                          "0"
+        "tall"                                          "0"
+        "visible"                                      "0"
+        "enabled"                                      "0"
+    }
 	"PlayerStatusHealthValue"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerStatusHealthValue"
-		"xpos"			"76"
+		"xpos"			"-2"
 		"xpos_minmode"	"61"
-		"ypos"			"52"	[$WIN32]
+		"ypos"			"-32"	[$WIN32]
 		"ypos"			"55"	[$X360]
 		"zpos"			"5"
 		"wide"			"50"
 		"tall"			"18"
-		"visible"		"0"
-		"enabled"		"0"
+		"visible"		"1"
+		"enabled"		"1"
 		"labelText"		"%Health%"
 		"textAlignment"	"center"	
 		"font"			"HudClassHealth"
 		"fgcolor"		"TanDark"
+
+		"pin_to_sibling"							"PlayerStatusHealthImageBG"
 	}
 	"PlayerStatusMaxHealthValue"
 	{

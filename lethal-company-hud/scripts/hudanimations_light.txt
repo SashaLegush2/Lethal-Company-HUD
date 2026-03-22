@@ -1,31 +1,13 @@
-//=====================================================================================================================
 event HudHealthBonusPulse
 {
-	Animate			PlayerStatusHealthValue			FgColor		"Main"					Linear		0.0		0.0
-
-	RunEvent		HudHealthBonusPulseLoop			0.4
+    Animate    buff                                       Alpha        "255"                                Linear     0.0 0.2
+    Animate    buff                                       Alpha        "0"                                    Linear     0.2 0.4
 }
-event HudHealthBonusPulseStop
-{
-	StopEvent		HudHealthBonusPulse				0.0
-	StopEvent		HudHealthBonusPulseLoop			0.0
 
-	Animate			PlayerStatusHealthValue			FgColor		"White"					Linear		0.0		0.0
-}
-//=====================================================================================================================
 event HudHealthDyingPulse
 {
-	Animate			PlayerStatusHealthValue			FgColor		"Low"					Linear		0.0		0.0
-
-	RunEvent		HudHealthDyingPulseLoop			0.25
-}
-event HudHealthDyingPulseStop
-{
-	StopEvent		HudHealthDyingPulse				0.0
-	StopEvent		HudHealthDyingPulseLoop			0.0
-
-	Animate			PlayerStatusHealthValue			FgColor		"White"					Linear		0.0		0.0
-}
+    Animate    hurt                                       Alpha        "255"                                Linear     0.0 0.075
+    Animate    hurt                                       Alpha        "0"                                    Linear     0.125 0.075
 //=====================================================================================================================
 event HudLowAmmoPulse
 {

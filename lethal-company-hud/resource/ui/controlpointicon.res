@@ -4,7 +4,7 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"ControlPointIcon"
-		"xpos"										"0"
+		"xpos"										"-10"
 		"ypos"										"0"
 		"zpos"										"2"
 		"wide"										"24"
@@ -32,7 +32,7 @@
 		"ypos"										"0"
 		"zpos"										"3"
 		"wide"										"10"
-		"tall"										"12"
+		"tall"										"18"
 		"visible"									"0"
 		"enabled"									"1"
 		"image"										"capture_icon"

@@ -6,6 +6,7 @@
 	{
 		"ControlName"								"Frame"
 		"fieldName"									"Spectator"
+		"wide"										"f0"
 		"tall"										"480"
 		"visible"									"1"
 		"enabled"									"1"
@@ -17,15 +18,14 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"ReinforcementsLabel"
-		"xpos"										"cs-0.5"
-		"ypos"										"50"
+		"xpos"										"0"
+		"ypos"										"150"
 		"wide"										"f0"
 		"tall"										"15"
 		"visible"									"1"
 		"enabled"									"1"
 		"proportionaltoparent"						"1"
 		"labelText"									"#game_respawntime_in_secs"
-		"textAlignment"								"center"
 		"font"										"HudFontSmallestShadow"
 		"fgcolor"									"White"
 	}

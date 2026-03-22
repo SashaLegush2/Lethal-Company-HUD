@@ -56,6 +56,7 @@
 		"fieldName"        "ReloadMenuButton"
 		"xpos"            "10"
 		"ypos"            "rs1-10"
+		"zpos"				"3"
 		"wide"            "32"
 		"tall"            "32"
 		"visible"        "1"
@@ -113,41 +114,185 @@
 		}
 		"TFLogoButton"
 		{
-			"ControlName"       "CExImageButton"
-			"fieldName"         "TFLogoButton"
-			"xpos"              "cs-0.5"
-			"ypos"              "30"
-			"wide"              "390"
-			"tall"              "196"
-			"zpos"              "3"
-			"visible"           "1"
-			"enabled"           "1"
-			"mouseinputenabled" "1"
-			"paintbackground"   "0"
-			"paintborder"       "0"
-			"labeltext"         ""
-			"command"           "engine toggle cl_mainmenu_safemode"
+			"controlname"	"EditablePanel"
+			"xpos"			"cs-0.5"
+			"ypos"			"30"
+			"zpos"			"3"
+			"wide"			"390"
+			"tall"			"196"
 
 			"SubImage"
 			{
-				"ControlName"   "ImagePanel"
-				"fieldName"     "SubImage"
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
 				"xpos"          "0"
 				"ypos"          "0"
-				"wide"          "390"
-				"tall"          "196"
-				"visible"       "1"
-				"enabled"       "1"
-				"image"         "replay/thumbnails/new_tf2_logo"
-				"scaleImage"    "1"
+				"wide"			"390"
+				"tall"			"196"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/new_tf2_logo"
 			}
+		}
+		"Modulate"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"0"
+			"ypos"			"0"
+			"zpos"			"1"
+			"wide"			"f0"
+			"tall"			"500"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"f0"
+				"tall"			"500"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/mod"
+				"drawcolor"		"LethalCompanyBrightOrange"
+			}
+		}
+		"menutl"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"0"
+			"ypos"			"12"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_topleft"
+			}
+		}	
+		"menutr"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"r64"
+			"ypos"			"12"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_topright"
+			}
+		}
+		"menubl"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"0"
+			"ypos"			"r80"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"mouseinputenabled"	"0"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_bottomleft"
+			}
+		}	
+		"menubr"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"r64"
+			"ypos"			"r80"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"mouseinputenabled"	"0"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_bottomright"
+			}
+		}	
+		"MenuBG"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"0"
+			"ypos"			"0"
+			"zpos"			"0"
+			"wide"			"f0"
+			"tall"			"500"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"f0"
+				"tall"			"500"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/blackbg"
+			}
+		}
+		"CustomShaderOverlay" //REQUIRES COLOR CORRECTION TO BE ENABLED. OTHERWISE WE GET A BLACKSCREEN. Someone get a coder! Force the setting on for all players?
+		{
+			"ControlName"	"ImagePanel"
+			"xpos"		    "0"
+			"ypos"		    "0"
+			"zpos"		    "-10000"
+			"wide"		    "f0"
+			"tall"		    "480"
+			"scaleimage"	"1"
+			"image"			"replay/thumbnails/celshade"
 		}
 		"Notifications_ShowButtonPanel"
 		{
 			"ControlName"	"EditablePanel"
 			"fieldName"		"Notifications_ShowButtonPanel"
-			"xpos"			"r40"
-			"ypos"			"r53"
+			"xpos"			"r55"
+			"ypos"			"r58"
 			"zpos"			"10"
 			"wide"			"32"
 			"tall"			"32"
@@ -318,10 +463,10 @@
 				}
 			}
 		}
-	"Servers"		//Play button
+	"ServersMenu"		//Play button
 	{
 		"ControlName"	"EditablePanel"
-		"fieldname"		"Servers"
+		"fieldname"		"ServersMenu"
 		"xpos"			"40"
 		"ypos"			"263"
 		"zpos"			"3"
@@ -354,7 +499,7 @@
 			"paintborder"		"0"
 
 			"defaultBgColor_override" "0 0 0 0"
-			"armedBgColor_override"   "254 71 0 255"
+			"armedBgColor_override"   "LethalCompanyBrightOrange"
 			"defaultFgColor_override" "252 86 23 255"
 			"armedFgColor_override"   "0 0 0 255"
 				
@@ -363,10 +508,10 @@
 			"navRight"		"HostAServerButton"
 		}
 	}
-		"Create"		//Host Button
+		"CreateMenu"		//Host Button
 		{
 			"ControlName"	"EditablePanel"
-			"fieldname"		"Create"
+			"fieldname"		"CreateMenu"
 			"xpos"			"40"
 			"ypos"			"293"
 			"zpos"			"4"
@@ -406,15 +551,15 @@
 				"navRight"		"FriendsContainer"
 				
 				"defaultBgColor_override" "0 0 0 0"
-				"armedBgColor_override"   "254 71 0 255"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
 				"defaultFgColor_override" "252 86 23 255"
 				"armedFgColor_override"   "0 0 0 255"
 			}
 		}
-		"Items"		//EQUIP Button
+		"ItemsMenu"		//EQUIP Button
 		{
 			"ControlName"	"EditablePanel"
-			"fieldname"		"Items"
+			"fieldname"		"ItemsMenu"
 			"xpos"			"40"
 			"ypos"			"323"
 			"zpos"			"15"
@@ -453,15 +598,15 @@
 				"navRight"		"FriendsContainer"
 				
 				"defaultBgColor_override" "0 0 0 0"
-				"armedBgColor_override"   "254 71 0 255"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
 				"defaultFgColor_override" "252 86 23 255"
 				"armedFgColor_override"   "0 0 0 255"
 			}
 		}
-		"Backpack"
+		"BackpackMenu"
 		{
 			"ControlName"	"EditablePanel"
-			"fieldname"		"Backpack"
+			"fieldname"		"BackpackMenu"
 			"xpos"			"40"
 			"ypos"			"353"
 			"zpos"			"4"
@@ -501,15 +646,15 @@
 				"navRight"		"FriendsContainer"
 				
 				"defaultBgColor_override" "0 0 0 0"
-				"armedBgColor_override"   "254 71 0 255"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
 				"defaultFgColor_override" "252 86 23 255"
 				"armedFgColor_override"   "0 0 0 255"
 			}
 		}
-				"Options"
+		"OptionsMenu"
 		{
 			"ControlName"	"EditablePanel"
-			"fieldname"		"Options"
+			"fieldname"		"OptionsMenu"
 			"xpos"			"40"
 			"ypos"			"383"
 			"zpos"			"5"
@@ -548,7 +693,7 @@
 				"navLeft"		"SettingsButton"
 				
 				"defaultBgColor_override" "0 0 0 0"
-				"armedBgColor_override"   "254 71 0 255"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
 				"defaultFgColor_override" "252 86 23 255"
 				"armedFgColor_override"   "0 0 0 255"
 			}
@@ -592,10 +737,55 @@
 				"paintborder"		"1"
 				
 				"defaultBgColor_override" "0 0 0 0"
-				"armedBgColor_override"   "254 71 0 255"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
 				"defaultFgColor_override" "252 86 23 255"
 				"armedFgColor_override"   "0 0 0 255"
 			}
+		}
+		"Disconnect"
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"Disconnect"
+			"xpos"			"40"
+			"ypos"			"413"
+			"zpos"			"15"
+			"wide"			"230"
+			"tall"			"25"
+			"visible"		"1"
+			"PaintBackgroundType"	"0"
+
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"zpos"			"3"
+				"wide"			"230"
+				"tall"			"25"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"use_proportional_insets" "1"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
+				
+				"paintbackground"	"1"
+				"paintborder"		"1"
+				
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+			}
+		}
 		"SafeMode"
 		{
 			"ControlName"	"EditablePanel"

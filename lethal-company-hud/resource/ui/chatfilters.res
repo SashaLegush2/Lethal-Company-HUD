@@ -4,11 +4,11 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"HudChatFilterPanel"
-		"xpos"										"2"
-		"ypos"										"143"
+		"xpos"										"160"
+		"ypos"										"255"
 		"zpos"										"0"
-		"wide"										"260"
-		"tall"										"26"
+		"wide"										"80"
+		"tall"										"170"
 		"visible"									"0"
 		"enabled"									"1"
 	}
@@ -17,7 +17,7 @@
 		"ControlName"								"CheckButton"
 		"fieldName"									"JoinLeave_Button"
 		"xpos"										"2"
-		"ypos"										"2"
+		"ypos"										"6"
 		"wide"										"80"
 		"tall"										"10"
 		"visible"									"1"
@@ -31,7 +31,7 @@
 		"ControlName"								"CheckButton"
 		"fieldName"									"NameChange_Button"
 		"xpos"										"2"
-		"ypos"										"0"
+		"ypos"										"12"
 		"wide"										"80"
 		"tall"										"10"
 		"visible"									"1"
@@ -42,14 +42,14 @@
 
 		"pin_to_sibling"							"JoinLeave_Button"
 		"pin_corner_to_sibling"						"PIN_TOPLEFT"
-		"pin_to_sibling_corner"						"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"						"PIN_BOTTOMLEFT"
 	}
 	"PublicChat_Button"
 	{
 		"ControlName"								"CheckButton"
 		"fieldName"									"PublicChat_Button"
 		"xpos"										"2"
-		"ypos"										"0"
+		"ypos"										"24"
 		"wide"										"80"
 		"tall"										"10"
 		"visible"									"1"
@@ -58,16 +58,16 @@
 		"labelText"									"#filter_publicchat"
 		"textAlignment"								"west"
 
-		"pin_to_sibling"							"NameChange_Button"
+		"pin_to_sibling"							"JoinLeave_Button"
 		"pin_corner_to_sibling"						"PIN_TOPLEFT"
-		"pin_to_sibling_corner"						"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"						"PIN_BOTTOMLEFT"
 	}
 	"ServerMSG_Button"
 	{
 		"ControlName"								"CheckButton"
 		"fieldName"									"ServerMSG_Button"
-		"xpos"										"0"
-		"ypos"										"2"
+		"xpos"										"2"
+		"ypos"										"36"
 		"wide"										"80"
 		"tall"										"10"
 		"visible"									"1"
@@ -85,7 +85,7 @@
 		"ControlName"								"CheckButton"
 		"fieldName"									"TeamChange_Button"
 		"xpos"										"2"
-		"ypos"										"0"
+		"ypos"										"48"
 		"wide"										"80"
 		"tall"										"10"
 		"visible"									"1"
@@ -94,16 +94,16 @@
 		"labelText"									"#filter_teamchange"
 		"textAlignment"								"west"
 
-		"pin_to_sibling"							"ServerMSG_Button"
+		"pin_to_sibling"							"JoinLeave_Button"
 		"pin_corner_to_sibling"						"PIN_TOPLEFT"
-		"pin_to_sibling_corner"						"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"						"PIN_BOTTOMLEFT"
 	}
 	"Achivement_Button"
 	{
 		"ControlName"								"CheckButton"
 		"fieldName"									"Achivement_Button"
 		"xpos"										"2"
-		"ypos"										"0"
+		"ypos"										"120"
 		"wide"										"90"
 		"tall"										"10"
 		"visible"									"1"
@@ -112,8 +112,8 @@
 		"labelText"									"#filter_achievement"
 		"textAlignment"								"west"
 
-		"pin_to_sibling"							"TeamChange_Button"
+		"pin_to_sibling"							"JoinLeave_Button"
 		"pin_corner_to_sibling"						"PIN_TOPLEFT"
-		"pin_to_sibling_corner"						"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"						"PIN_BOTTOMLEFT"
 	}
 }

@@ -16,8 +16,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"BlueScore"
-		"xpos"										"cs-0.5-115"
-		"ypos"										"rs1-23"
+		"xpos"										"5"
+		"ypos"										"r75"
 		"zpos"										"8"
 		"wide"										"80"
 		"tall"										"35"
@@ -50,8 +50,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"RedScore"
-		"xpos"										"cs-0.5+115"
-		"ypos"										"rs1-23"
+		"xpos"										"125"
+		"ypos"										"r75"
 		"zpos"										"8"
 		"wide"										"80"
 		"tall"										"35"
@@ -84,8 +84,8 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"PlayingToCluster"
-		"xpos"										"0"
-		"ypos"										"0"
+		"xpos"										"-320"
+		"ypos"										"-10"
 		"zpos"										"10"
 		"wide"										"f0"
 		"tall"										"f0"
@@ -106,7 +106,7 @@
 			"proportionaltoparent"					"1"
 			"labelText"								"#TF_PlayingTo"
 			"textAlignment"							"center"
-			"font"									"DefaultVerySmall"
+			"font"									"HudHintText"
 			"fgcolor"								"White"
 		}
 	}

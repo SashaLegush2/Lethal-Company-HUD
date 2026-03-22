@@ -12,7 +12,7 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"ObjectiveStatusTimePanel"
-		"xpos"										"cs-0.5"
+		"xpos"										"cs-0.7"
 		"ypos"										"45"
 		"zpos"										"1"
 		"wide"										"80"
@@ -44,7 +44,7 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"TimerImage"
-		"xpos"			"cs-0.35"
+		"xpos"			"cs-0.5"
 		"ypos"			"c-209"
 		"zpos"			"1"
 		"wide"			"100"
@@ -59,9 +59,9 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"SunnyImage"
-		"xpos"			"cs1.25"
+		"xpos"			"cs0.7"
 		"ypos"			"c-198"
-		"zpos"			"1"
+		"zpos"			"2"
 		"wide"			"25"
 		"tall"			"25"
 		"visible"		"1"
@@ -70,12 +70,27 @@
 		"scaleImage"	"1"
 		"mouseinputenabled"	"0"
 	}
+	"ChatImage"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ChatImage"
+		"xpos"			"40"
+		"ypos"			"r240"
+		"zpos"			"1"
+		"wide"			"130"
+		"tall"			"200"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/chatborder"
+		"scaleImage"	"1"
+		"mouseinputenabled"	"0"
+	}
 	"TeamStatus"
 	{
 		"ControlName"								"CTFTeamStatus"
 		"fieldName"									"TeamStatus"
-		"xpos"										"0"
-		"ypos"										"0"
+		"xpos"										"245"
+		"ypos"										"r15"
 		"zpos"										"2"
 		"wide"										"f0"
 		"tall"										"15"
@@ -84,16 +99,16 @@
 
 		"max_size"									"15"
 
-		"6v6_gap"									"1"
-		"12v12_gap"									"1"
+		"6v6_gap"									"0"
+		"12v12_gap"									"0"
 
 		"team1_grow_dir"							"west"
-		"team1_base_x"								"c-45"
-		"team1_max_expand"							"180"
+		"team1_base_x"								"c0"
+		"team1_max_expand"							"160"
 
 		"team2_grow_dir"							"east"
-		"team2_base_x"								"c45"
-		"team2_max_expand"							"180"
+		"team2_base_x"								"c0"
+		"team2_max_expand"							"160"
 
 		"PlayerPanels_KV"
 		{

@@ -1,29 +1,34 @@
 "Resource/GameMenu.res"
 {
-	"Servers"
+	"ServersMenu"
 	{
 		"label"									"> Host"
 		"command"								"OpenCreateMultiplayerGameDialog"
+		"onlyatmenu"							"1"
 	}
-	"Create"
+	"CreateMenu"
 	{
 		"label"									"> Join a crew"
 		"command"								"OpenServerBrowser"
+		"onlyatmenu"							"1"
 	}
-	"Items"
+	"ItemsMenu"
 	{
 		"label"									"> Settings"
 		"command"								"OpenOptionsDialog"
+		"onlyatmenu"							"1"
 	}
-	"Backpack"
+	"BackpackMenu"
 	{
 		"label"									"> Items"
 		"command" 								"engine open_charinfo_direct"
+		"onlyatmenu"							"1"
 	}
-	"Options"
+	"OptionsMenu"
 	{
 		"label"									"> Advanced Options"
 		"command"								"opentf2options"
+		"onlyatmenu"							"1"
 	}
 	"Disconnect"
 	{
@@ -36,5 +41,23 @@
 		"label"									"> Quit"
 		"command"								"engine replay_confirmquit"
 		"OnlyAtMenu"							"1"
+	}
+	"TFLogoButton"
+	{
+		"label"									""
+		"command"								"0"
+		"onlyatmenu"							"1"
+	}
+	"Modulate"
+	{
+		"label"									""
+		"command"								"0"
+		"onlyingame"							"1"
+	}
+	"MenuBG"
+	{
+		"label"									""
+		"command"								"0"
+		"onlyatmenu"							"1"
 	}
 }

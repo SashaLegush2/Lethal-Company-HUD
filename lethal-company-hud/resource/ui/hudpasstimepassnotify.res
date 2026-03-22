@@ -5,7 +5,7 @@
 		"ControlName"								"EditablePanel"
 		"fieldName"									"HudPasstimePassNotify"
 		"xpos"										"0"
-		"ypos"										"16"
+		"ypos"										"65"
 		"zpos"										"0"
 		"wide"										"f0"
 		"tall"										"f0"
