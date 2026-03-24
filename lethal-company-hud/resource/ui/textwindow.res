@@ -25,28 +25,7 @@
 		"visible"									"1"
 		"enabled"									"1"
 		"paintbackground"							"1"
-		"bgcolor_override"							"TransparentBlack"
-	}
-	"Explanation"
-	{
-		"ControlName"								"CExLabel"
-		"fieldName"									"Explanation"
-		"xpos"										"0"
-		"ypos"										"0"
-		"zpos"										"10"
-		"wide"										"f0"
-		"tall"										"12"
-		"visible"									"1"
-		"enabled"									"1"
-		"proportionaltoparent"						"1"
-		"mouseinputenabled"							"0"
-		"labelText"									"Click Anywhere To Continue"
-		"AllCaps"									"1"
-		"textAlignment"								"center"
-		"fgcolor"									"White"
-		"font"										"FontStorePrice"
-		"paintbackground"							"1"
-		"bgcolor_override"							"TransparentBlack"
+		"bgcolor_override"							"Black"
 	}
 	"OK"
 	{
@@ -70,15 +49,6 @@
 		"defaultFgColor_override"					"White"
 		"armedFgColor_override"						"White"
 		"depressedFgColor_override"					"White"
-	}
-	"OKShortKey"
-	{
-		"ControlName"								"CExButton"
-		"fieldName"									"OKShortKey"
-		"xpos"										"9999"
-		"labelText"									"&E"
-		"Command"									"okay"
-		"visible"									"1"
 	}
 	"HTMLMessage"
 	{
