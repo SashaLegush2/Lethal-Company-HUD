@@ -135,14 +135,27 @@
 				"image"			"replay/thumbnails/new_tf2_logo"
 			}
 		}
-		"Modulate"
+		"FakeModulate"
 		{
-			"controlname"	"EditablePanel"
+			"ControlName"	"EditablePanel"
+			"fieldname"		"FakeModulate"
 			"xpos"			"0"
 			"ypos"			"0"
-			"zpos"			"1"
+			"zpos"			"-5"
 			"wide"			"f0"
 			"tall"			"500"
+			"visible"		"1"
+			"paintbackground"	"1"
+			"bgcolor_override"	"67 29 4 230"
+		}
+		"gametl"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"c-350"
+			"ypos"			"60"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
 
 			"SubImage"
 			{
@@ -150,15 +163,14 @@
 				"fieldname"		"SubImage"
 				"xpos"          "0"
 				"ypos"          "0"
-				"wide"			"f0"
-				"tall"			"500"
+				"wide"			"64"
+				"tall"			"64"
 				"visible"		"1"
 				"enabled"		"1"
 				"scaleimage"	"1"
-				"image"			"replay/thumbnails/mod"
-				"drawcolor"		"LethalCompanyBrightOrange"
+				"image"			"replay/thumbnails/menu_topleft"
 			}
-		}
+		}	
 		"menutl"
 		{
 			"controlname"	"EditablePanel"
@@ -182,6 +194,29 @@
 				"image"			"replay/thumbnails/menu_topleft"
 			}
 		}	
+		"gametr"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"r144"
+			"ypos"			"60"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_topright"
+			}
+		}
 		"menutr"
 		{
 			"controlname"	"EditablePanel"
@@ -205,6 +240,30 @@
 				"image"			"replay/thumbnails/menu_topright"
 			}
 		}
+		"gamebl"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"c-350"
+			"ypos"			"r104"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"mouseinputenabled"	"0"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_bottomleft"
+			}
+		}	
 		"menubl"
 		{
 			"controlname"	"EditablePanel"
@@ -253,6 +312,53 @@
 				"image"			"replay/thumbnails/menu_bottomright"
 			}
 		}	
+		"gamebr"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"r144"
+			"ypos"			"r104"
+			"zpos"			"3"
+			"wide"			"64"
+			"tall"			"64"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"64"
+				"tall"			"64"
+				"mouseinputenabled"	"0"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/menu_bottomright"
+			}
+		}	
+		"lethalguylogo"
+		{
+			"controlname"	"EditablePanel"
+			"xpos"			"c-30"
+			"ypos"			"cs-0.45"
+			"zpos"			"0"
+			"wide"			"300"
+			"tall"			"300"
+
+			"SubImage"
+			{
+				"controlname"	"ImagePanel"
+				"fieldname"		"SubImage"
+				"xpos"          "0"
+				"ypos"          "0"
+				"wide"			"300"
+				"tall"			"300"
+				"visible"		"1"
+				"enabled"		"1"
+				"scaleimage"	"1"
+				"image"			"replay/thumbnails/lethalguy"
+			}
+		}
 		"MenuBG"
 		{
 			"controlname"	"EditablePanel"
@@ -463,57 +569,150 @@
 				}
 			}
 		}
-	"ServersMenu"		//Play button
-	{
-		"ControlName"	"EditablePanel"
-		"fieldname"		"ServersMenu"
-		"xpos"			"40"
-		"ypos"			"263"
-		"zpos"			"3"
-		"wide"			"230"
-		"tall"			"25"
-			
-		"SubButton"
+		"ServersMenu"		//Play button
 		{
-			"ControlName"	"CExImageButton"
-			"fieldName"		"SubButton"
+			"ControlName"	"EditablePanel"
+			"fieldname"		"ServersMenu"
+			"xpos"			"40"
+			"ypos"			"263"
 			"zpos"			"3"
 			"wide"			"230"
 			"tall"			"25"
-			"autoResize"	"0"
-			"pinCorner"		"3"
-			"visible"		"1"
-			"enabled"		"1"
-			"tabPosition"	"0"
-			"font"			"HudFontMedium"
-			"textAlignment"	"west"
-			"dulltext"		"0"
-			"brighttext"	"0"
-			"default"		"1"
+			
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"zpos"			"3"
+				"wide"			"230"
+				"tall"			"25"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
 				
-			"sound_armed"        "UI/buttonrollover.wav"
-			"sound_depressed"	"UI/buttonclick.wav"
-			"sound_released"	"UI/buttonclickrelease.wav"
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
 				
-			"paintbackground"	"1"
-			"paintborder"		"0"
+				"paintbackground"	"1"
+				"paintborder"		"0"
 
-			"defaultBgColor_override" "0 0 0 0"
-			"armedBgColor_override"   "LethalCompanyBrightOrange"
-			"defaultFgColor_override" "252 86 23 255"
-			"armedFgColor_override"   "0 0 0 255"
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
 				
-			"navUp"			"SettingsButton"
-			"navDown"		"ReplayButton"
-			"navRight"		"HostAServerButton"
+				"navUp"			"SettingsButton"
+				"navDown"		"ReplayButton"
+				"navRight"		"HostAServerButton"
+			}
 		}
-	}
+		"ServersGame"		//Play button
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"ServersGame"
+			"xpos"			"c-290"
+			"ypos"			"203"
+			"zpos"			"3"
+			"wide"			"230"
+			"tall"			"25"
+			
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"zpos"			"3"
+				"wide"			"230"
+				"tall"			"25"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
+				
+				"paintbackground"	"1"
+				"paintborder"		"0"
+
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+				
+				"navUp"			"SettingsButton"
+				"navDown"		"ReplayButton"
+				"navRight"		"HostAServerButton"
+			}
+		}
 		"CreateMenu"		//Host Button
 		{
 			"ControlName"	"EditablePanel"
 			"fieldname"		"CreateMenu"
 			"xpos"			"40"
 			"ypos"			"293"
+			"zpos"			"4"
+			"wide"			"230"
+			"tall"			"25"
+			"visible"		"1"
+
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"wide"			"230"
+				"tall"			"25"
+				"zpos"			"4"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"use_proportional_insets" "1"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"	
+
+				"paintbackground"	"1"
+				"paintborder"		"0"
+				
+				"navUp"			"SettingsButton"
+				"navDown"		"ReplayBrowserButton"
+				"navLeft"		"ServerBrowserButton"
+				"navRight"		"FriendsContainer"
+				
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+			}
+		}
+		"CreateGame"		//Host Button
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"CreateGame"
+			"xpos"			"c-290"
+			"ypos"			"233"
 			"zpos"			"4"
 			"wide"			"230"
 			"tall"			"25"
@@ -603,12 +802,107 @@
 				"armedFgColor_override"   "0 0 0 255"
 			}
 		}
+		"ItemsGame"		//EQUIP Button
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"ItemsGame"
+			"xpos"			"c-290"
+			"ypos"			"263"
+			"zpos"			"15"
+			"wide"			"230"
+			"tall"			"25"
+			"visible"		"1"
+			"PaintBackgroundType"	"0"
+
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"wide"			"230"
+				"tall"			"25"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"use_proportional_insets" "1"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
+				
+				"paintbackground"	"1"
+				"paintborder"		"0"
+				
+				"navUp"			"LearnButton"
+				"navDown"		"SettingsButton"
+				"navRight"		"FriendsContainer"
+				
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+			}
+		}
 		"BackpackMenu"
 		{
 			"ControlName"	"EditablePanel"
 			"fieldname"		"BackpackMenu"
 			"xpos"			"40"
 			"ypos"			"353"
+			"zpos"			"4"
+			"wide"			"230"
+			"tall"			"25"
+			"visible"		"1"
+
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"wide"			"230"
+				"tall"			"25"
+				"zpos"			"4"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"use_proportional_insets" "1"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_armed"        "UI/buttonrollover.wav"
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"	
+
+				"paintbackground"	"1"
+				"paintborder"		"0"
+				
+				"navUp"			"SettingsButton"
+				"navDown"		"ReplayBrowserButton"
+				"navLeft"		"ServerBrowserButton"
+				"navRight"		"FriendsContainer"
+				
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+			}
+		}
+		"BackpackGame"
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"BackpackGame"
+			"xpos"			"c-290"
+			"ypos"			"293"
 			"zpos"			"4"
 			"wide"			"230"
 			"tall"			"25"
@@ -698,6 +992,53 @@
 				"armedFgColor_override"   "0 0 0 255"
 			}
 		}
+		"OptionsGame"
+		{
+			"ControlName"	"EditablePanel"
+			"fieldname"		"OptionsGame"
+			"xpos"			"c-290"
+			"ypos"			"323"
+			"zpos"			"5"
+			"wide"			"230"
+			"tall"			"25"
+			"visible"		"1"
+			"PaintBackgroundType"	"0"
+
+			"SubButton"
+			{
+				"ControlName"	"CExImageButton"
+				"fieldName"		"SubButton"
+				"wide"			"230"
+				"tall"			"25"
+				"autoResize"	"0"
+				"pinCorner"		"3"
+				"visible"		"1"
+				"enabled"		"1"
+				"tabPosition"	"0"
+				"use_proportional_insets" "1"
+				"font"			"HudFontMedium"
+				"textAlignment"	"west"
+				"dulltext"		"0"
+				"brighttext"	"0"
+				"default"		"1"
+				
+				"sound_depressed"	"UI/buttonclick.wav"
+				"sound_released"	"UI/buttonclickrelease.wav"
+				
+				"paintbackground"	"1"
+				"paintborder"		"0"
+				
+				"navUp"			"EquipButton"
+				"navDown"		"ServerBrowserButton"
+				"navRight"		"ReportBugButton"
+				"navLeft"		"SettingsButton"
+				
+				"defaultBgColor_override" "0 0 0 0"
+				"armedBgColor_override"   "LethalCompanyBrightOrange"
+				"defaultFgColor_override" "252 86 23 255"
+				"armedFgColor_override"   "0 0 0 255"
+			}
+		}
 		"Quit"
 		{
 			"ControlName"	"EditablePanel"
@@ -746,8 +1087,8 @@
 		{
 			"ControlName"	"EditablePanel"
 			"fieldname"		"Disconnect"
-			"xpos"			"40"
-			"ypos"			"413"
+			"xpos"			"c-290"
+			"ypos"			"353"
 			"zpos"			"15"
 			"wide"			"230"
 			"tall"			"25"

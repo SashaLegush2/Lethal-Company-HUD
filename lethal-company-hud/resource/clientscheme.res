@@ -188,6 +188,7 @@
 		"LethalCompanyOrange"								"217 69 8 255"
 		"LethalCompanyBrightOrange"							"255 112 1 255"
 		"LethalCompanyGreen"								"40 209 56 255"
+		"LethalCompanyYellow"								"249 203 98 255"
 	}
 	"BaseSettings"
 	{

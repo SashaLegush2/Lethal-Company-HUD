@@ -231,11 +231,9 @@
 		"enabled"				"1"
 		"zpos"					"0"
 		"xpos"					"c10"
-		"xpos_minmode"			"c-60"
 		"ypos"					"105"
 		
 		"wide"					"180"
-		"wide_minmode"			"120"		
 		
 		"tall"					"90"
 		"textAlignment"			"center"

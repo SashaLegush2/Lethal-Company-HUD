@@ -1,238 +1,388 @@
-#base "SourceSchemeBase.res"
+#base "sourceschemebase.res"
 
-"Scheme"
+Scheme
 {
-	"Colors"
+    //////////////////////// COLORS ///////////////////////////
+	// color details
+	// this is a list of all the colors used by the scheme
+	Colors
 	{
-		"White"												"225 220 220 255"
-		"Main"												"80 175 115 255"
-		"Gray"												"150 150 150 255"
-		"BlackGray"											"72 71 70 255"
-		"BlackMedium"										"32 31 30 255"
-		"Black"												"0 0 0 255"
-		"TransparentBlack"									"0 0 0 125"
+	    "TFDarkBrown"               "54 54 54 255"
+	    "TFDarkBrownTransparent"    "54 54 54 190"
+	    "TFTanBright"               "236 236 236 150"
+	    "TFTanLight"                "201 201 201 150"
+	    "TFTanMedium"               "131 131 131 150"
+	    
+	    "TFTanLightBright"          "229 229 229 90"
+	    "TFTanLightDark"            "96 96 96 90"
+	    
+	    "TFOrangeBright"            "255 112 1 255"
+	    
+	    "TFTextBright"              "251 251 251 150"
+	    "TFTextLight"               "201 201 201 255"
+	    "TFTextMedium"              "131 131 131 255"
+	    "TFTextMediumDark"          "104 104 104 255"
+	    "TFTextBlack"               "42 42 42 255"
+	    "TFTextDull"                "131 131 131 255"
+
+	    "TFMediumBrown"		"69 64 58 255"
+
+	    "QuickListBGDeselected"		"42 51 28 255" //simplified list deselected
+	    "QuickListBGSelected"               "62 76 41 255" //simplified list selected
+	    
+	    "Blank"				"0 0 0 0"
+	    
+	    // background colors
+		"ControlBG"			"76 88 68 255"		// background color of controls
+		"ControlDarkBG"		"90 106 80 255"		// darker background color; used for background of scrollbars
+		"WindowBG"			"62 70 55 255"		// background color of text edit panes (chat, text entries, etc.)
+		"SelectionBG"		"62 76 41 255"	// background color of any selected text or menu item
+		"SelectionBG2"		"42 51 28 255"		// selection background in window w/o focus
+		"ListBG"			"74 14 14 255"		// background of server browser, buddy list, etc.
+		
+		//i copied the clientscheme colors from my PF hud, dont mind these
+		"PureWhite"				"255 255 255 255"
+		"PureBlack"				"0 0 0 255"
+		"PFGrey" 				"32 32 32 180"
+		"PFGreen"				"152 191 101 255"
+		"PFDarkGreen"			"62 76 41 255"
+		"PFGreenDim" 			"152 191 101 128"
+		"PFWhite"				"255 255 246 255"
+
+		//Lethal Company Colors
+		"LethalCompanyOrange"								"217 69 8 255"
+		"LethalCompanyBrightOrange"							"255 112 1 255"
+		"LethalCompanyGreen"								"40 209 56 255"
+		"LethalCompanyYellow"								"249 203 98 255"
+		"LethalCompanyRed"									"121 25 26 255"
+		"LethalCompanyDarkRed"								"74 14 14 255"
 	}
-	"BaseSettings"
+	BaseSettings
 	{
-		"Border.Bright"										"Blank"
-		"Border.Dark"										"Blank"
-		"Border.Selection"									"Blank"
+	
+		//seemingly absent from vanilla file
+		SectionedListPanel.SelectedBgColor				"TFOrangeBright" 	//keybind menu selected
+		SectionedListPanel.OutOfFocusSelectedBgColor	"TFOrangeBright" 	//keybind menu selected, out of focus
+		
+		// scheme-specific colors
+		Border.Bright					"TFTanLightDark"	// the lit side of a control
+		Border.Dark						"TFTanLightDark"		// the dark/unlit side of a control
+		Border.Selection				"BorderSelection"			// the additional border color for displaying the default/selected button
 
-		"Button.TextColor"									"White"
-		"Button.BgColor"									"BlackGray"
-		"Button.ArmedTextColor"								"Black"
-		"Button.ArmedBgColor"								"Main"
-		"Button.DepressedTextColor"							"White"
-		"Button.DepressedBgColor"							"BlackGray"
-		"Button.FocusBorderColor"							"TransparentBlack"
+		Button.TextColor				"TFTextBright"
+		Button.BgColor					"LethalCompanyRed"
+		Button.ArmedTextColor			"TFDarkBrown"
+		Button.ArmedBgColor				"TFTanBright"
+		Button.DepressedTextColor		"TFDarkBrown"
+		Button.DepressedBgColor			"TFTanLight"	
+		Button.FocusBorderColor			"TransparentBlack"
+		
+		CheckButton.TextColor			"TFTextBright"
+		CheckButton.SelectedTextColor		"TFTextBright"
+		CheckButton.BgColor				"LethalCompanyRed"
+		CheckButton.HighlightFgColor		"TFTextMedium"
+		CheckButton.ArmedBgColor		"Blank"
+		CheckButton.DepressedBgColor		"Blank"
+		CheckButton.Border1  			"Border.Dark" 		// the left checkbutton border
+		CheckButton.Border2  			"Border.Bright"		// the right checkbutton border
+		CheckButton.Check				"TFTanBright"	// color of the check itself
+		CheckButton.DisabledBgColor	    "ListBG"
 
-		"CheckButton.TextColor"								"White"
-		"CheckButton.SelectedTextColor"						"White"
-		"CheckButton.BgColor"								"TransparentBlack"
-		"CheckButton.HighlightFgColor"						"Main"
-		"CheckButton.ArmedBgColor"							"Blank"
-		"CheckButton.DepressedBgColor"						"Blank"
-		"CheckButton.Border1"								"Blank"
-		"CheckButton.Border2"								"Blank"
-		"CheckButton.Check"									"White"
-		"CheckButton.DisabledBgColor"						"TransparentBlack"
+		ToggleButton.SelectedTextColor	"TFTextBright"
+		
+		ComboBoxButton.ArrowColor		"TFTanLight"
+		ComboBoxButton.ArmedArrowColor	"TFTanBright"
+		ComboBoxButton.BgColor			"LethalCompanyRed"
+		ComboBoxButton.DisabledBgColor	"Blank"
+		
+		RadioButton.TextColor		"TFTextBright"
+		RadioButton.SelectedTextColor	"TFTextBright"
+		RadioButton.ArmedTextColor	"TFTextMedium"
+		
+		Frame.BgColor					"Blank"
+		Frame.OutOfFocusBgColor			"Blank"
+		FrameGrip.Color1				"TFTanMedium"
+		FrameGrip.Color2				"TFDarkBrown"
+		FrameTitleButton.FgColor		"TFTanBright"
+		FrameTitleBar.Font			"DefaultLarge"		[!$OSX]
+		FrameTitleBar.TextColor			"TFTanBright"
+		FrameTitleBar.DisabledTextColor	"TFTanLight"
+		
+		Label.TextDullColor				"TFTextDull"
+		Label.TextColor					"TFTextBright"
+		Label.TextBrightColor			"TFTextBright"
+		Label.SelectedTextColor			"TFTextBright"
+		Label.BgColor					"Blank"
+		Label.DisabledFgColor1			"TFTextDull"	
+		Label.DisabledFgColor2			"Blank"	
+		
+		ListPanel.TextColor					"TFTextBright"
+		ListPanel.BgColor					"ListBG"
+		ListPanel.SelectedBgColor			"SelectionBG"
+		ListPanel.SelectedOutOfFocusBgColor	"SelectionBG2"
+		
+		MainMenu.TextColor			"TanLight"			[!$OSX]
+		MainMenu.ArmedTextColor		"117 107 94 255"	[!$OSX]
+		MainMenu.Inset				"32"
+		
+		Menu.TextInset					"6"
+		Menu.FgColor			"TFTextLight"
+		Menu.BgColor			"ListBG"
+		Menu.ArmedFgColor		"TFTextBright"
+		Menu.ArmedBgColor		"TFOrangeBright"
+		Menu.DividerColor		"BorderDark"
+		
+		ScrollBarButton.FgColor				"TFDarkBrown"
+		ScrollBarButton.BgColor				"TFTanLight"
+		ScrollBarButton.ArmedFgColor		"TFDarkBrown"
+		ScrollBarButton.ArmedBgColor		"TFTanBright"
+		ScrollBarButton.DepressedFgColor	"TFDarkBrown"
+		ScrollBarButton.DepressedBgColor	"TFTanLight"
 
-		"ToggleButton.SelectedTextColor"					"White"
-
-		"ComboBoxButton.ArrowColor"							"White"
-		"ComboBoxButton.ArmedArrowColor"					"White"
-		"ComboBoxButton.BgColor"							"Blank"
-		"ComboBoxButton.DisabledBgColor"					"Blank"
-
-		"RadioButton.TextColor"								"White"
-		"RadioButton.SelectedTextColor"						"White"
-		"RadioButton.ArmedTextColor"						"Main"
-
-		"RichText.BgColor"									"TransparentBlack"
-		"RichText.SelectedTextColor"						"Black"
-		"RichText.SelectedBgColor"							"Main"
-
-		"Frame.BgColor"										"BlackMedium"
-		"Frame.OutOfFocusBgColor"							"BlackMedium"
-		"FrameGrip.Color1"									"Blank"
-		"FrameGrip.Color2"									"Blank"
-		"FrameTitleButton.FgColor"							"Gray"
-		"FrameTitleBar.TextColor"							"Gray"
-		"FrameTitleBar.DisabledTextColor"					"Gray"
-
-		"Label.TextDullColor"								"White"
-		"Label.TextColor"									"White"
-		"Label.TextBrightColor"								"White"
-		"Label.SelectedTextColor"							"White"
-		"Label.BgColor"										"Blank"
-		"Label.DisabledFgColor1"							"Gray"
-		"Label.DisabledFgColor2"							"Blank"
-
-		"ListPanel.TextColor"								"White"
-		"ListPanel.SelectedTextColor"						"Black"
-		"ListPanel.BgColor"									"TransparentBlack"
-		"ListPanel.SelectedBgColor"							"Main"
-		"ListPanel.SelectedOutOfFocusBgColor"				"Main"
-
-		"SectionedListPanel.HeaderTextColor"				"White"
-		"SectionedListPanel.HeaderBgColor"					"Blank"
-		"SectionedListPanel.DividerColor"					"Black"
-		"SectionedListPanel.TextColor"						"White"
-		"SectionedListPanel.BrightTextColor"				"White"
-		"SectionedListPanel.BgColor"						"TransparentBlack"
-		"SectionedListPanel.SelectedTextColor"				"Black"
-		"SectionedListPanel.SelectedBgColor"				"Main"
-		"SectionedListPanel.OutOfFocusSelectedTextColor"	"Black"
-		"SectionedListPanel.OutOfFocusSelectedBgColor"		"Main"
-
-		"Tooltip.TextColor"									"Black"
-		"Tooltip.BgColor"									"Gray"
-
-		"MainMenu.TextColor"								"White"
-		"MainMenu.ArmedTextColor"							"White"
-		"MainMenu.Backdrop" 								"Blank"
-
-		"Menu.FgColor"										"White"
-		"Menu.BgColor"										"BlackGray"
-		"Menu.ArmedFgColor"									"White"
-		"Menu.ArmedBgColor"									"Main"
-		"Menu.DividerColor"									"White"
-
-		"PropertySheet.TextColor"							"White"
-		"PropertySheet.SelectedTextColor"					"White"
-
-		"ScrollBarButton.FgColor"							"Gray"
-		"ScrollBarButton.BgColor"							"TransparentBlack"
-		"ScrollBarButton.ArmedFgColor"						"Gray"
-		"ScrollBarButton.ArmedBgColor"						"Main"
-		"ScrollBarButton.DepressedFgColor"					"Gray"
-		"ScrollBarButton.DepressedBgColor"					"TransparentBlack"
-
-		"ScrollBarSlider.BgColor"							"Black"
-		"ScrollBarSlider.FgColor"							"Gray"
-
-		"Slider.NobColor"									"White"
-		"Slider.TextColor"									"White"
-		"Slider.TrackColor"									"TransparentBlack"
-		"Slider.DisabledTextColor1"							"Gray"
-		"Slider.DisabledTextColor2"							"Blank"
-
-		"TextEntry.TextColor"								"White"
-		"TextEntry.SelectedTextColor"						"Black"
-		"TextEntry.DisabledTextColor"						"White"
-		"TextEntry.BgColor"									"TransparentBlack"
-		"TextEntry.SelectedBgColor"							"Main"
-
-		"Console.TextColor"									"Main"
+		ScrollBarSlider.BgColor				"LethalCompanyDarkRed"		// this isn't really used
+		ScrollBarSlider.FgColor				"LethalCompanyRed"		// handle with which the slider is grabbed
+		
+		Slider.NobColor				"TFTanLight"		
+		Slider.TextColor			"TFTextBright"
+		Slider.TrackColor			"ListBG"
+		Slider.DisabledTextColor1	"TFTextMediumDark"
+        Slider.DisabledTextColor2	"Blank"
+		
+		TextEntry.TextColor			        "TFTextBright"
+		TextEntry.DisabledTextColor	        "TFTextMedium"
+		TextEntry.SelectedBgColor	        "TFOrangeBright"
 	}
-	"Fonts"
+	
+	Fonts
 	{
-		"DefaultFixedOutline"
+		"MainMenuFont"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "outline" "1" "dropshadow" "0" "antialias" "0" }
+			"1"	[!$OSX]
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"18"
+				"weight"	"500"
+				"additive"	"0"
+				"antialias" "1"
+			}
 		}
-		"Default"
+		"MenuLarge"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1" }
+			"1"	[$X360]
+			{
+				"tall_hidef"		"24"
+			}
 		}
-		"DefaultBold"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "15" "weight" "0" "antialias" "1" }
-		}
-		"DefaultUnderline"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "15" "weight" "0" "antialias" "1" "underline" "1" }
-		}
-		"DefaultSmall"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "13" "weight" "0" "antialias" "1" }
-		}
-		"DefaultSmallDropShadow"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "13" "weight" "0" "antialias" "1" "dropshadow" "1" }
-		}
-		"DefaultVerySmall"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "weight" "0" "antialias" "1" }
-		}
-		"DefaultLarge"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "weight" "0" "antialias" "1" }
-		}
-		"UiBold"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "13" "weight" "0" "antialias" "1" }
-		}
-		"ConsoleText"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "15" "weight" "0" "antialias" "1" }
-		}
-		"DefaultFixed"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "weight" "0" "antialias" "1" }
-		}
-		"DefaultFixedDropShadow"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "weight" "0" "antialias" "1" "dropshadow" "1" }
-		}
-		"AchievementTitleFont"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "20" "weight" "0" "antialias" "1"}
-		}
-		"AchievementTitleFontSmaller"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "weight" "0" "antialias" "1"}
-		}
-		"AchievementDescriptionFont"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "15" "weight" "0" "antialias" "1" "outline" "0"}
-			"2" { "name" "IBM 3270 Semi-Condensed" "tall" "20" "weight" "0" "antialias" "1" "outline" "0"}
-		}
-		"AchievementItemTitle"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1"}
-		}
-		"AchievementItemDate"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1"}
-		}
-		"AchievementItemTitleLarge"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "weight" "0" "antialias" "1"}
-		}
-		"AchievementItemDescription"
-		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "weight" "0" "antialias" "1"}
-		}
+
 		"ServerBrowserTitle"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "32" "weight" "0" "antialias" "1" }
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"35"
+				"tall_lodef"	"40"
+				"weight"	"500"
+				"additive"	"0"
+				"antialias" "1"
+			}
 		}
+
+		"Default" [$OSX]
+		{
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"14"
+				"weight"	"500"
+			}
+		}
+		
+		"DefaultLarge"
+		{
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed" [!$POSIX]
+				"name"		"IBM 3270 Semi-Condensed" [$POSIX]
+				"tall"		"23"
+				"weight"	"0"
+				"antialias"	"1"
+			}
+		}
+
 		"ServerBrowserSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1" }
-			"2" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1" }
-			"3" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "weight" "0" "antialias" "1" }
-			"4" { "name" "IBM 3270 Semi-Condensed" "tall" "19" "weight" "0" "antialias" "1" }
-			"5" { "name" "IBM 3270 Semi-Condensed" "tall" "19" "weight" "0" "antialias" "1" }
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"16"
+				"weight"	"0"
+				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
+				"yres"	"480 599"
+			}
+			"2"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"16"
+				"weight"	"0"
+				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
+				"yres"	"600 767"
+			}
+			"3"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"16"
+				"weight"	"0"
+				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
+				"yres"	"768 1023"
+				"antialias"	"1"
+			}
+			"4"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"19"
+				"weight"	"0"
+				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
+				"yres"	"1024 1199"
+				"antialias"	"1"
+			}
+			"5"
+			{
+				"name"		"IBM 3270 Semi-Condensed"
+				"tall"		"19"
+				"weight"	"0"
+				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
+				"yres"	"1200 6000"
+				"antialias"	"1"
+			}
+		}
+		
+				
+		AchievementItemTitle	[!$OSX]
+		{
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
+				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"weight"		"1500"
+				"tall"			"16" [!$OSX]
+				"tall"			"18" [$OSX]
+				"antialias"		"1"
+			}
+		}
+		
+		AchievementItemTitleLarge	[!$OSX]
+		{
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
+				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"weight"		"1500"
+				"tall"			"18" [!$OSX]
+				"tall"			"19" [$OSX]
+				"antialias"		"1"
+			}
+		}
+		
+		AchievementItemDescription	[!$OSX]
+		{
+			"1"
+			{
+				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
+				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"weight"		"1000"
+				"tall"			"14" [!$OSX]
+				"tall"			"12" [$OSX]
+				"antialias"		"1" [!$OSX]
+			}
+		}
+
+	}
+	
+	Borders
+	{
+		FrameBorder
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"0"
+			
+			"image"					"replay/thumbnails/color_panel_red"
+			"src_corner_height"		"10"				// pixels inside the image
+			"src_corner_width"		"10"
+			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"8"	
 		}
 	}
-	"Borders"
+	
+	CustomFontFiles
 	{
-		"FrameBorder"
+		"6" 
 		{
-			"Left"		{ "1" { "color" "BlackMedium" } "2" { "color" "BlackMedium" } }
-			"Right"		{ "1" { "color" "BlackMedium" } "2" { "color" "BlackMedium" } }
-			"Top"		{ "1" { "color" "BlackMedium" } "2" { "color" "BlackMedium" } }
-			"Bottom"	{ "1" { "color" "BlackMedium" } "2" { "color" "BlackMedium" } }
+			"font" "resource/tf2build.ttf"
+			"name" "TF2 Build"
+			"turkish"
+			{
+				"range" "0x0000 0x015F"
+			}
+			"swedish"
+			{
+				"range" "0x0000 0x00F6"
+			}
+			"spanish"
+			{
+				"range" "0x0000 0x00FC"
+			}
+			"romanian"
+			{
+				"range" "0x0000 0x021B"
+			}
+			"polish"
+			{
+				"range" "0x0000 0x017C"
+			}
+			"norwegian"
+			{
+				"range" "0x0000 0x00F8"
+			}
+			"danish"
+			{
+				"range" "0x0000 0x00F8"
+			}
+			"hungarian"
+			{
+				"range" "0x0000 0x0171"
+			}
+			"german"
+			{
+				"range" "0x0000 0x00FC"
+			}
+			"french"
+			{
+				"range" "0x0000 0x0178"
+			}
+			"finnish"
+			{
+				"range" "0x0000 0x017E"
+			}
+			"czech"
+			{
+				"range" "0x0000 0x017E"
+			}
+			"bulgarian"
+			{
+				"range" "0x0000 0x0451"
+			}
+			"russian"
+			{
+				"range" "0x0000 0x0451"
+			}	
 		}
-	}
-	"CustomFontFiles"
-	{
-		"5"
-		{
-			"font" "resource/fonts/heebo.ttf"
-			"name" "Heebo Bold"
-		}
+		"10"		"resource/linux_fonts/dejavusans.ttf"
+		"11"		"resource/linux_fonts/dejavusans-bold.ttf"
+		"12"		"resource/linux_fonts/dejavusans-boldoblique.ttf"
+		"13"		"resource/linux_fonts/dejavusans-oblique.ttf"
+		"14"		"resource/linux_fonts/liberationsans-regular.ttf"
+		"15"		"resource/linux_fonts/liberationsans-bold.ttf"
+		"16"		"resource/linux_fonts/liberationmono-regular.ttf"
+		"17"		"resource/linux_fonts/firasans-regular.ttf"
 	}
 }
