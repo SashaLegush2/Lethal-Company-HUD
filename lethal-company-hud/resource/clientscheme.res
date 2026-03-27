@@ -561,11 +561,11 @@
 		}
 		"Marlett"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "20" "symbol" "1" "range" "0x0000 0x007F" }
+			"1" { "name" "Marlett" "tall" "20" "symbol" "1" "range" "0x0000 0x007F" }
 		}
 		"MarlettSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "symbol" "1" "range" "0x0000 0x007F" }
+			"1" { "name" "Marlett" "tall" "14" "symbol" "1" "range" "0x0000 0x007F" }
 		}
 		"MenuMainTitle"
 		{
