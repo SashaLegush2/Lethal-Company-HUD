@@ -97,21 +97,6 @@
 			"proportionaltoparent"    "1"
 		}    
 	}
-		"VersionLabel"
-		{
-			"ControlName"	"CExLabel"
-			"fieldName"		"VersionLabel"
-			"xpos"			"10"
-			"ypos"			"rs1-40"
-			"wide"			"300"
-			"tall"			"20"
-			"visible"		"1"
-			"enabled"		"1"
-			"font"			"HudFontSmallBold"
-			"labelText"		"v1"
-			"textAlignment"	"west"
-			"fgcolor"		"252 86 23 255"
-		}
 		"TFLogoButton"
 		{
 			"controlname"	"EditablePanel"
@@ -498,15 +483,15 @@
 		{
 			"ControlName"								"EditablePanel"
 			"fieldName"									"Notifications_Panel"
-			"xpos"										"c-345"
-			"ypos"										"100"
+			"xpos"										"r235"
+			"ypos"										"r100"
 			"zpos"										"10"
 			"wide"										"210"
 			"tall"										"80"
 			"visible"									"0"
 			"PaintBackgroundType"						"2"
 			"paintbackground"							"1"
-			"bgcolor_override"							"LabelTransparent"
+			"bgcolor_override"							"20 20 20 255"
 
 			"Notifications_CloseButton"
 			{

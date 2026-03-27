@@ -113,7 +113,7 @@
 		"PlayerPanels_KV"
 		{
 			"visible"								"0"
-			"wide"									"8"
+			"wide"									"15"
 			"tall"									"15"
 			"zpos"									"1"
 			"proportionaltoparent"					"1"
@@ -139,7 +139,7 @@
 				"xpos"								"cs-0.5"
 				"ypos"								"cs-0.5"
 				"zpos"								"5"
-				"wide"								"8"
+				"wide"								"15"
 				"tall"								"15"
 				"visible"							"1"
 				"enabled"							"1"
