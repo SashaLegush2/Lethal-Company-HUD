@@ -696,7 +696,7 @@
 		{
 			"ControlName"		"EditablePanel"
 			"fieldName"			"BlueScoreValueContainer"
-			"xpos"				"100"
+			"xpos"				"97"
 			"ypos"				"2"
 			"zpos"				"10"
 			"wide"				"100"
@@ -729,8 +729,8 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"		"ScoreShadow"
-				"xpos"			"0"
-				"ypos"			"0"
+				"xpos"			"1"
+				"ypos"			"1"
 				"zpos"			"7"
 				"wide"			"100"
 				"tall"			"25"
@@ -739,7 +739,7 @@
 				"textAlignment"	"east"	
 				"labelText"		"%score%"
 				"font"			"HudFontGiant"
-				"fgcolor"		"TanDarker"		
+				"fgcolor"		"Black"		
 				"proportionalToParent"	"1"
 				"textinsetx"	"30"
 			}
@@ -749,7 +749,7 @@
 		{
 			"ControlName"		"EditablePanel"
 			"fieldName"			"RedScoreValueContainer"
-			"xpos"				"r200"
+			"xpos"				"r197"
 			"ypos"				"2"
 			"zpos"				"10"
 			"wide"				"100"
@@ -782,8 +782,8 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"		"ScoreShadow"
-				"xpos"			"0"
-				"ypos"			"0"
+				"xpos"			"1"
+				"ypos"			"1"
 				"zpos"			"7"
 				"wide"			"100"
 				"tall"			"25"
@@ -792,7 +792,7 @@
 				"textAlignment"	"west"	
 				"labelText"		"%score%"
 				"font"			"HudFontGiant"
-				"fgcolor"		"TanDarker"		
+				"fgcolor"		"Black"		
 				"proportionalToParent"	"1"
 				"textinsetx"	"30"
 			}
