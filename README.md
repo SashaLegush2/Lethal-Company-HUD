@@ -1,9 +1,8 @@
 # Lethal-Company-HUD
 
 Become the greatest asset of Mann. Co with this hud!
-image of how the hud looks goes here
 
-some more text here, use your noggin once youll finally get to readme editing
+incredibly work in progress (and probably wont be updated, i kinda want to work on my other hud)
 
 # *Credits*
 • [LightHUD (base of this hud)](https://tf2huds.dev/hud/LightHUD)
