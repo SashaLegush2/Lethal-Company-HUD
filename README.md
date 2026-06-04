@@ -2,7 +2,7 @@
 
 Become the greatest asset of Mann. Co with this hud!
 
-incredibly work in progress (and probably wont be updated, i kinda want to work on my other hud)
+incredily raw, linux fonts dont work, havent been tested on all gamemodes
 
 # *Credits*
 • [LightHUD (base of this hud)](https://tf2huds.dev/hud/LightHUD)
