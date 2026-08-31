@@ -159,7 +159,7 @@ Scheme
 		{
 			"1"	[!$OSX]
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"18"
 				"weight"	"500"
 				"additive"	"0"
@@ -178,7 +178,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"35"
 				"tall_lodef"	"40"
 				"weight"	"500"
@@ -191,7 +191,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"14"
 				"weight"	"500"
 			}
@@ -201,8 +201,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed" [!$POSIX]
-				"name"		"IBM 3270 Semi-Condensed" [$POSIX]
+				"name"		"ibm-font" [!$POSIX]
+				"name"		"ibm-font" [$POSIX]
 				"tall"		"23"
 				"weight"	"0"
 				"antialias"	"1"
@@ -213,7 +213,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"16"
 				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -221,7 +221,7 @@ Scheme
 			}
 			"2"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"16"
 				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -229,7 +229,7 @@ Scheme
 			}
 			"3"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"16"
 				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -238,7 +238,7 @@ Scheme
 			}
 			"4"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"19"
 				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -247,7 +247,7 @@ Scheme
 			}
 			"5"
 			{
-				"name"		"IBM 3270 Semi-Condensed"
+				"name"		"ibm-font"
 				"tall"		"19"
 				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -261,8 +261,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
-				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"name"		"ibm-font" [!$OSX]
+				"name"		"ibm-font" [$OSX]
 				"weight"		"1500"
 				"tall"			"16" [!$OSX]
 				"tall"			"18" [$OSX]
@@ -274,8 +274,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
-				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"name"		"ibm-font" [!$OSX]
+				"name"		"ibm-font" [$OSX]
 				"weight"		"1500"
 				"tall"			"18" [!$OSX]
 				"tall"			"19" [$OSX]
@@ -287,8 +287,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"IBM 3270 Semi-Condensed" [!$OSX]
-				"name"		"IBM 3270 Semi-Condensed" [$OSX]
+				"name"		"ibm-font" [!$OSX]
+				"name"		"ibm-font" [$OSX]
 				"weight"		"1000"
 				"tall"			"14" [!$OSX]
 				"tall"			"12" [$OSX]

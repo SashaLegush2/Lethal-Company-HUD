@@ -22,29 +22,43 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"PlayerStatusHealthImage"
-		"xpos"			"69"
+		"xpos"			"66"
 		"ypos"			"25"
 		"zpos"			"4"
 		"wide"			"92"
 		"tall"			"92"
-		"visible"		"0"
-		"enabled"		"0"
+		"visible"		"1"
+		"enabled"		"1"
 		"scaleImage"	"1"	
 	}		
 	"PlayerStatusHealthImageBG"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"PlayerStatusHealthImageBG"
-		"xpos"			"85"
-		"ypos"			"20"
-		"zpos"			"0"
-		"wide"			"55"
-		"tall"			"110"
+		"xpos"			"63"
+		"ypos"			"22"
+		"zpos"			"1"
+		"wide"			"99"
+		"tall"			"99"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/health_cross"
+		"image"			"../hud/health_bg"
 		"scaleImage"	"1"	
 	}	
+	"PlayerStatusHealthBonusImage"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"PlayerStatusHealthBonusImage"
+		"xpos"			"63"	[$WIN32]
+		"ypos"			"22"	[$WIN32]
+		"zpos"			"0"
+		"wide"			"99"	[$WIN32]
+		"tall"			"99"	[$WIN32]
+		"visible"		"0"
+		"enabled"		"1"
+		"image"			"../hud/health_over_bg"
+		"scaleImage"	"1"	
+	}
 	"classmodelpanelBG"
 	{
 		"ControlName"	"CTFImagePanel"
@@ -97,31 +111,21 @@
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
 		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
 	}
-    "PlayerStatusHealthBonusImage"
-    {
-        "ControlName"                                  "ImagePanel"
-        "fieldName"                                      "PlayerStatusHealthBonusImage"
-        "xpos"                                          "99999"
-        "wide"                                          "0"
-        "tall"                                          "0"
-        "visible"                                      "0"
-        "enabled"                                      "0"
-    }
 	"PlayerStatusHealthValue"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerStatusHealthValue"
-		"xpos"			"-2"
-		"ypos"			"-32"	[$WIN32]
+		"xpos"			"-23"
+		"ypos"			"-38"	[$WIN32]
 		"ypos"			"55"	[$X360]
 		"zpos"			"5"
 		"wide"			"50"
-		"tall"			"18"
+		"tall"			"20"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"%Health%"
 		"textAlignment"	"center"	
-		"font"			"HudClassHealth"
+		"font"			"EconFontMedium"
 		"fgcolor"		"TanDark"
 
 		"pin_to_sibling"							"PlayerStatusHealthImageBG"

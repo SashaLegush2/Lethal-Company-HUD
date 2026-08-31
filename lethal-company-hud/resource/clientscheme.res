@@ -425,139 +425,139 @@
 	{
 		"DamageFont"
 		{
-			"1" { "name" "Semi-Condensed" "tall" "20" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "20" "antialias" "1" "dropshadow" "1" }
 		}
 		"Default"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" }
 		}
 		"DefaultSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "12" "antialias" "1" }
 		}
 		"DefaultVerySmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" "range" "0x0000 0x017F" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" "range" "0x0000 0x017F" }
 		}
 		"CenterPrintText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" "additive" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" "additive" "1" }
 		}
 		"HudHintText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" }
 		}
 		"HudFontGiant"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "24" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
 		}
 		"HudFontGiantBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "46" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "46" "antialias" "1" }
 		}
 		"HudFontBiggerBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "35" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "35" "antialias" "1" }
 		}
 		"HudFontBiggerBoldShadow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "35" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "35" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontBig"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "36" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "36" "antialias" "1" }
 		}
 		"HudFontMediumBig"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "30" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "30" "antialias" "1" }
 		}
 		"HudFontMediumBigBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "30" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "30" "antialias" "1" }
 		}
 		"HudFontMedium"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "24" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSecondary"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "24" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "24" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSmallBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmallSecondary"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmallShadow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmallishBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "antialias" "1" }
 		}
 		"HudFontSmallishBoldShadow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "antialias" "1" }
 		}
 		"HudFontSmallBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "antialias" "1" }
 		}
 		"HudFontSmallest"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" }
 		}
 		"HudFontSmallestShadow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmallestBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "12" "antialias" "1" }
 		}
 		"StorePromotionsTitle"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"FontCartPrice"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "antialias" "1" }
 		}
 		"FontStorePrice"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"FontStoreOriginalPrice"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"FontStorePriceSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "6" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "6" "antialias" "1" }
 		}
 		"TFTypeDeath"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "28" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "28" "antialias" "1" }
 		}
 		"Icons"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "28" "additive" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "28" "additive" "1" "antialias" "1" }
 		}
 		"Marlett"
 		{
@@ -569,211 +569,211 @@
 		}
 		"MenuMainTitle"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" "dropshadow" "1" }
 		}
 		"ScoreboardSmallest"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "6" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "6" "antialias" "1" }
 		}
 		"ScoreboardVerySmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"ScoreboardSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"ScoreboardMediumSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "range" "0x0000 0x007F" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "range" "0x0000 0x007F" "antialias" "1" }
 		}
 		"ScoreboardMedium"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "20" "range" "0x0000 0x007F" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "20" "range" "0x0000 0x007F" "antialias" "1" }
 		}
 		"TargetID"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "antialias" "1" "dropshadow" "1" "range" "0x000 0xFFFF" }
+			"1" { "name" "ibm-font" "tall" "12" "antialias" "1" "dropshadow" "1" "range" "0x000 0xFFFF" }
 		}
 		"ChatFont"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "dropshadow" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "dropshadow" "1" "antialias" "1" }
 		}
 		"TFFontSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"TFFontMedium"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"ImportToolSmallestBold"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"ImportToolSmallest"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"SpectatorVerySmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" }
 		}
 		"ItemFontNameSmallest"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontNameSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"ItemFontNameLarge"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "12" "antialias" "1" }
 		}
 		"ItemFontNameLarger"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"ItemFontAttribSmallest"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" }
 		}
 		"ItemFontAttribSmallv2"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontAttribSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontAttribLarge"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" }
 		}
 		"ItemFontAttribLarger"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "antialias" "1" }
 		}
 		"AchievementTracker_Name"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_Desc"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "additive" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "additive" "1" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_DescGlow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_DescBlur"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"ItemTrackerScore_InGame"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" }
 		}
 		"QuestFlavorText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"QuestObjectiveText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"QuestLargeText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "antialias" "1" }
 		}
 		"QuestStickyText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "20" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "20" "antialias" "1" }
 		}
 		"QuestInstructionText_Merasmus"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "22" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "22" "antialias" "1" }
 		}
 		"QuestFlavorText_Merasmus"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "22" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "22" "antialias" "1" }
 		}
 		"QuestObjectiveText_Merasmus"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "18" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "18" "antialias" "1" }
 		}
 		"QuestMediumText_Merasmus"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "13" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "13" "antialias" "1" }
 		}
 		"QuestLargeText_Merasmus"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "16" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "16" "antialias" "1" }
 		}
 		"AdFont_ItemName"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"AdFont_AdText"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"AdFont_PurchaseButton"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"TradeUp_Text"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "8" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "8" "antialias" "1" }
 		}
 		"TradeUp_Quote"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" "italic" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" "italic" "1" }
 		}
 		"EconFontSmall"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "antialias" "1" }
 		}
 		"EconFontMedium"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "24" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
 		}
 		"MMenuPlayListDesc"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "9" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "9" "antialias" "1" }
 		}
 		"XPSource"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "antialias" "1" }
 		}
 		"XPSource_Glow"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "11" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "11" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"MapVotesPercentage"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "12" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "ibm-font" "tall" "12" "antialias" "1" "dropshadow" "1" }
 		}
 		"QuestMap_Small_Blur"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"QuestMap_Small"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "7" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "7" "antialias" "1" }
 		}
 		"QuestMap_Medium"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "10" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "10" "antialias" "1" }
 		}
 		"QuestMap_Large"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "14" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "14" "antialias" "1" }
 		}
 		"QuestMap_Huge"
 		{
-			"1" { "name" "IBM 3270 Semi-Condensed" "tall" "30" "antialias" "1" }
+			"1" { "name" "ibm-font" "tall" "30" "antialias" "1" }
 		}
 	}
 	//===========================================================================================================================================================================
@@ -1745,47 +1745,8 @@
 	{
 		"1"
 		{
-			"font" "resource/fonts/heebo.ttf"
-			"name" "Heebo Bold"
-		}
-		"2"
-		{
-			"font" "resource/fonts/heeboicons.ttf"
-			"name" "Heebo Icons V2"
-
-			"english"		{ "range" "0x000 0xFFFF" }
-			"arabic"		{ "range" "0x000 0xFFFF" }
-			"brazilian"		{ "range" "0x000 0xFFFF" }
-			"bulgarian"		{ "range" "0x000 0xFFFF" }
-			"czech"			{ "range" "0x000 0xFFFF" }
-			"danish"		{ "range" "0x000 0xFFFF" }
-			"dutch"			{ "range" "0x000 0xFFFF" }
-			"finnish"		{ "range" "0x000 0xFFFF" }
-			"french"		{ "range" "0x000 0xFFFF" }
-			"german"		{ "range" "0x000 0xFFFF" }
-			"greek"			{ "range" "0x000 0xFFFF" }
-			"hebrew"		{ "range" "0x000 0xFFFF" }
-			"hungarian"		{ "range" "0x000 0xFFFF" }
-			"italian"		{ "range" "0x000 0xFFFF" }
-			"japanese"		{ "range" "0x000 0xFFFF" }
-			"korean"		{ "range" "0x000 0xFFFF" }
-			"koreana"		{ "range" "0x000 0xFFFF" }
-			"latvian"		{ "range" "0x000 0xFFFF" }
-			"lithuanian"	{ "range" "0x000 0xFFFF" }
-			"norwegian"		{ "range" "0x000 0xFFFF" }
-			"pirate"		{ "range" "0x000 0xFFFF" }
-			"polish"		{ "range" "0x000 0xFFFF" }
-			"portuguese"	{ "range" "0x000 0xFFFF" }
-			"romanian"		{ "range" "0x000 0xFFFF" }
-			"russian"		{ "range" "0x000 0xFFFF" }
-			"schinese"		{ "range" "0x000 0xFFFF" }
-			"slovak"		{ "range" "0x000 0xFFFF" }
-			"spanish"		{ "range" "0x000 0xFFFF" }
-			"swedish"		{ "range" "0x000 0xFFFF" }
-			"tchinese"		{ "range" "0x000 0xFFFF" }
-			"thai"			{ "range" "0x000 0xFFFF" }
-			"turkish"		{ "range" "0x000 0xFFFF" }
-			"ukrainian"		{ "range" "0x000 0xFFFF" }
+			"font" "resource/fonts/ibm-font.ttf"
+			"name" "ibm-font"
 		}
 	}
 }

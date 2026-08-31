@@ -1,14 +1,3 @@
-event HudHealthBonusPulse
-{
-    Animate    buff                                       Alpha        "255"                                Linear     0.0 0.2
-    Animate    buff                                       Alpha        "0"                                    Linear     0.2 0.4
-}
-
-event HudHealthDyingPulse
-{
-    Animate    hurt                                       Alpha        "255"                                Linear     0.0 0.075
-    Animate    hurt                                       Alpha        "0"                                    Linear     0.125 0.075
-//=====================================================================================================================
 event HudLowAmmoPulse
 {
 	Animate			AmmoInClip						FgColor		"Low"					Linear		0.0		0.0
@@ -234,3 +223,38 @@ event WinningNextMapVote{}
 event LosingNextMapVote{}
 
 //=====================================================================================================================
+
+event MenuOpen
+{
+	StopEvent	MenuClose 0.0 
+RunEvent SetHudChatAlpha 0
+	// fade in
+	Animate HudMenu Alpha 		"255"		Linear 0.0 0.1
+	Animate HudMenu SelectionAlpha 	"255"		Linear 0.0 0.1
+	Animate HudMenu FgColor		"FgColor"		Linear 0.0 0.1
+	Animate HudMenu MenuColor		"MenuColor"	Linear  0.0 0.1
+	Animate HudMenu ItemColor		"ItemColor"	Linear 0.0 0.1
+	Animate HudMenu TextScan		"1"		Linear 0.0 0.1
+
+	// Undo any blur
+	Animate HudMenu		Blur		"1"			Linear	0.0		0.01
+}
+
+event SetHudChatAlpha
+{
+//	Animate HudChat bgcolor "0 0 0 0" linear 0.0 0.0
+//	Animate HudChat bgcolor "0 0 0 0" linear 0.0 100.0
+//	Animate HudChatHistory bgcolor "0 0 0 0" linear 0.0 0.0
+//	Animate HudChatHistory bgcolor "0 0 0 0" linear 0.0 100.0
+	
+	Animate HudChat bgcolor "0 0 0 0" linear 0.0 0.0
+	Animate HudChat bgcolor "0 0 0 0" linear 0.0 100.0
+	Animate HudChatHistory bgcolor "0 0 0 0" linear 0.0 0.0
+	Animate HudChatHistory bgcolor "0 0 0 0" linear 0.0 100.0
+	
+	RunEvent SetHudChatAlphaLoop 0.1
+}
+event SetHudChatAlphaLoop
+{
+	RunEvent SetHudChatAlpha 0.1
+}

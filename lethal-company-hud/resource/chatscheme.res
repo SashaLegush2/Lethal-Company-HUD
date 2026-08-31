@@ -191,7 +191,7 @@
 		{
 			"1"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"12"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -199,7 +199,7 @@
 			}
 			"2"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"13"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -207,7 +207,7 @@
 			}
 			"3"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"14"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -216,7 +216,7 @@
 			}
 			"4"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"16"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -225,7 +225,7 @@
 			}
 			"5"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"20"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -237,21 +237,21 @@
 		{
 			"1"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -259,7 +259,7 @@
 			}
 			"4"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"14"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -267,7 +267,7 @@
 			}
 			"5"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"16"
 				"range"										"0x0000 0x017F"
 				"yres"										"1200 6000"
@@ -280,7 +280,7 @@
 
 			"1"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"10"
 				"weight"									"0"
 				"yres"										"480 599"
@@ -288,7 +288,7 @@
 			}
 			"2"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"14"
 				"weight"									"0"
 				"yres"										"600 767"
@@ -296,7 +296,7 @@
 			}
 			"3"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"13"
 				"weight"									"0"
 				"yres"										"768 1023"
@@ -304,7 +304,7 @@
 			}
 			"4"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"17"
 				"weight"									"0"
 				"yres"										"1024 1199"
@@ -312,7 +312,7 @@
 			}
 			"5"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"22"
 				"weight"									"0"
 				"yres"										"1200 10000"
@@ -324,7 +324,7 @@
 		{
 			"1"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"7"
 				"weight"									"0"
 				"yres"										"480 599"
@@ -332,7 +332,7 @@
 			}
 			"2"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"9"
 				"weight"									"0"
 				"yres"										"600 767"
@@ -340,7 +340,7 @@
 			}
 			"3"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"11"
 				"weight"									"0"
 				"yres"										"768 1023"
@@ -348,7 +348,7 @@
 			}
 			"4"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"13"
 				"weight"									"0"
 				"yres"										"1024 1199"
@@ -356,7 +356,7 @@
 			}
 			"5"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"17"
 				"weight"									"0"
 				"yres"										"1200 10000"
@@ -368,7 +368,7 @@
 		{
 			"1"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"12"
 				"weight"									"700"
 				"yres"										"480 599"
@@ -376,7 +376,7 @@
 			}
 			"2"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"14"
 				"weight"									"700"
 				"yres"										"600 767"
@@ -384,7 +384,7 @@
 			}
 			"3"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"15"
 				"weight"									"700"
 				"yres"										"768 1023"
@@ -392,7 +392,7 @@
 			}
 			"4"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"17"
 				"weight"									"700"
 				"yres"										"1024 1199"
@@ -400,7 +400,7 @@
 			}
 			"5"
 			{
-				"name"										"IBM 3270 Semi-Condensed"
+				"name"										"ibm-font"
 				"tall"										"22"
 				"weight"									"700"
 				"yres"										"1200 10000"
