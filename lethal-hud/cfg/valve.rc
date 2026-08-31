@@ -1,0 +1,10 @@
+mat_viewportscale 0.9999999
+mat_viewportupscale 1
+
+exec joystick.cfg
+exec autoexec.cfg
+exec customization.cfg
+
+stuffcmds
+startupmenu
+sv_unlockedchapters 99
