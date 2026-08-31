@@ -1,14 +1,18 @@
 # Lethal-Company-HUD
 
 Become the greatest asset of Mann. Co with this hud!
-
 incredily raw, linux fonts dont work, havent been tested on all gamemodes
 
-# *Credits*
-• [LightHUD (base of this hud)](https://tf2huds.dev/hud/LightHUD)
+# Changelog:
 
-• [Cueki, for shaders](https://github.com/cueki/hud-screenspace-shaders)
+31.08.2026
+You can now disable the in-game shaders by typing shader_off in console!
+Type shader_on to enable it back!
+*This will only work if the hud folder is named "lethal-hud"*
 
-• [Zeekers, for the game](https://store.steampowered.com/app/1966720/Lethal_Company/)
+# Credits
 
-• [SolarLightHUD-REDUX for pibblehud](https://comfig.app/huds/page/solarlighthud-redux/)
+• LightHUD (base of this hud)
+• Cueki, for shaders
+• Zeekers, for the game
+• SolarLightHUD-REDUX for pibblehud
