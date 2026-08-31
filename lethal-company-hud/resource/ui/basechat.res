@@ -14,6 +14,7 @@
 		"paintbackground"							"0"
 		"PaintBackgroundType"						"0"
 		"bgcolor_override"							"0 0 0 0"
+		"alpha"										"0"
 	}
 
 	"ChatInputLine"
@@ -37,7 +38,7 @@
 		"xpos"										"rs1-2"
 		"ypos"										"rs1-2"
 		"zpos"										"1"
-		"wide"										"15"
+		"wide"										"0"
 		"tall"										"15"
 		"visible"									"1"
 		"enabled"									"1"

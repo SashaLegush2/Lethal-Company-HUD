@@ -35,12 +35,12 @@
 		"fieldName"									"HudKothTimeStatus"
 		"visible"									"1"
 		"enabled"									"1"
-		"xpos"										"cs-0.5"
+		"xpos"										"0"
 		"ypos"										"0"
-		"wide"										"86"
-		"tall"										"30"
+		"wide"										"f0"
+		"tall"										"100"
 		"blue_active_xpos"							"0"
-		"red_active_xpos"							"46"
+		"red_active_xpos"							"0"
 	}
 	"HudItemEffectMeter"
 	{

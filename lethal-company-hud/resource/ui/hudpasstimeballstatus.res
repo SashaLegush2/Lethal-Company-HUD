@@ -231,7 +231,7 @@
 		"enabled"				"1"
 		"zpos"					"0"
 		"xpos"					"c10"
-		"ypos"					"105"
+		"ypos"					"65"
 		
 		"wide"					"180"
 		
