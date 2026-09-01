@@ -30,7 +30,7 @@
 		}
 		"if_mvm"
 		{
-			"team1_player_base_y"					"70"
+			"team1_player_base_y"					"0"
 		}
 
 		"avatar_width"								"63"

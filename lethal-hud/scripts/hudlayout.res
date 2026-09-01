@@ -911,7 +911,7 @@
 		"xpos"										"c-15"
 		"ypos"										"442"
 		"wide"										"30"
-		"tall"										"30"
+		"tall"										"50"
 		"zpos"										"99"
 	}
 	"HudStalemate"
@@ -1012,8 +1012,9 @@
 		"enabled"									"1"
 		"xpos"										"0"
 		"ypos"										"0"
+		"zpos"										"10"
 		"wide"										"f0"
-		"tall"										"100"
+		"tall"										"120"
 	}
 	"HudAchievementTracker"
 	{

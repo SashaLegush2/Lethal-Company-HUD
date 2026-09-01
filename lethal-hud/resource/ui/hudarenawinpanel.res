@@ -4,8 +4,8 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"ArenaWinPanelScores"
-		"xpos"										"cs-0.5"
-		"ypos"										"45"
+		"xpos"										"cs-0.5-15"
+		"ypos"										"40"
 		"wide"										"f0"
 		"tall"										"30"
 		"visible"									"1"

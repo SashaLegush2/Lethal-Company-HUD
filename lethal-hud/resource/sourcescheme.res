@@ -384,5 +384,10 @@ Scheme
 		"15"		"resource/linux_fonts/liberationsans-bold.ttf"
 		"16"		"resource/linux_fonts/liberationmono-regular.ttf"
 		"17"		"resource/linux_fonts/firasans-regular.ttf"
+		"18"
+		{
+			"font" "resource/fonts/ibm-font.ttf"
+			"name" "ibm-font"
+		}
 	}
 }

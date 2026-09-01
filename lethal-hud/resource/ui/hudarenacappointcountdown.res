@@ -5,7 +5,7 @@
 		"ControlName"								"CExLabel"
 		"fieldName"									"CapCountdownLabel"
 		"xpos"										"3"
-		"ypos"										"8"
+		"ypos"										"16"
 		"zpos"										"-1"
 		"wide"										"24"
 		"tall"										"24"

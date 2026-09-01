@@ -786,5 +786,10 @@
 	{
 		"1" "resource/HALFLIFE2.ttf"
 		"2" "resource/HL2EP2.ttf"
+		"3"
+		{
+			"font" "resource/fonts/ibm-font.ttf"
+			"name" "ibm-font"
+		}
 	}
 }

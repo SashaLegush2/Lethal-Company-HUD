@@ -4,9 +4,9 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"BlueTeam"
-		"xpos"										"cs-0.5-10"
-		"ypos"										"0"
-		"zpos"										"0"
+		"xpos"										"cs-0.5-20"
+		"ypos"										"83"
+		"zpos"										"10"
 		"wide"										"20"
 		"tall"										"16"
 		"visible"									"1"
@@ -48,12 +48,28 @@
 			"pin_to_sibling"						"count"
 		}
 	}
+
+	"VSStar"
+	{
+		"ControlName"	"ImagePanel"		
+		"fieldName"		"VSStar"
+		"xpos"			"c-12"
+		"ypos"			"80"
+		"zpos"			"3"
+		"wide"			"22"
+		"tall"			"22"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/pibblehudstar"
+		"scaleImage"	"1"
+		"drawcolor" "TanLight"
+	}
 	"RedTeam"
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"RedTeam"
-		"xpos"										"cs-0.5+10"
-		"ypos"										"0"
+		"xpos"										"cs-0.5+20"
+		"ypos"										"83"
 		"zpos"										"0"
 		"wide"										"20"
 		"tall"										"16"

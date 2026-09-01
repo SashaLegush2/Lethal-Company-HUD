@@ -80,7 +80,7 @@
 		"ypos"			"5"	[$WIN32]
 		"xpos"			"41"	[$X360]
 		"ypos"			"r82"	[$X360]
-		"zpos"			"1"		
+		"zpos"			"10"		
 		"wide"			"150"
 		"tall"			"150"
 		"visible"		"1"

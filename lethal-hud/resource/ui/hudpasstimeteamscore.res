@@ -16,8 +16,8 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"BlueScore"
-		"xpos"										"5"
-		"ypos"										"r75"
+		"xpos"										"cs-0.5-69"
+		"ypos"										"57"
 		"zpos"										"8"
 		"wide"										"80"
 		"tall"										"35"
@@ -46,12 +46,28 @@
 
 		"pin_to_sibling"							"BlueScore"
 	}
+
+	"VSStar"
+	{
+		"ControlName"	"ImagePanel"		
+		"fieldName"		"VSStar"
+		"xpos"			"c-15"
+		"ypos"			"58"
+		"zpos"			"3"
+		"wide"			"30"
+		"tall"			"30"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/pibblehudstar"
+		"scaleImage"	"1"
+		"drawcolor" "TanLight"
+	}
 	"RedScore"
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"RedScore"
-		"xpos"										"125"
-		"ypos"										"r75"
+		"xpos"										"cs-0.5+69"
+		"ypos"										"57"
 		"zpos"										"8"
 		"wide"										"80"
 		"tall"										"35"
@@ -84,7 +100,7 @@
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"PlayingToCluster"
-		"xpos"										"-320"
+		"xpos"										"cs-0.5"
 		"ypos"										"-10"
 		"zpos"										"10"
 		"wide"										"f0"
