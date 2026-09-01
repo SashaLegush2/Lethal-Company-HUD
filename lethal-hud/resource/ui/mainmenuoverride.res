@@ -50,17 +50,17 @@
 			"xpos"									"9999"
 		}
 	}
-	"ReloadMenuButton"
+	"ReloadMenuButton" //turn this on when making edits for main menu
 	{
 		"ControlName"    "CExImageButton"
 		"fieldName"        "ReloadMenuButton"
 		"xpos"            "10"
 		"ypos"            "rs1-10"
 		"zpos"				"3"
-		"wide"            "32"
-		"tall"            "32"
-		"visible"        "1"
-		"enabled"        "1"
+		"wide"            "0" //32
+		"tall"            "0" //32
+		"visible"        "0" //1
+		"enabled"        "0" //1
 		"textinsetx"    "25"
 		"use_proportional_insets" "1"
 		"font"            "MontserratBlack22"
