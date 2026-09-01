@@ -12,6 +12,17 @@
 		"enabled"									"1"
 		"paintbackground"							"0"
 	}
+	"CustomShaderOverlay" //REQUIRES COLOR CORRECTION TO BE ENABLED. OTHERWISE WE GET A BLACKSCREEN. Someone get a coder! Force the setting on for all players?
+	{
+		"ControlName"	"ImagePanel"
+		"xpos"		    "0"
+		"ypos"		    "0"
+		"zpos"		    "-10000"
+		"wide"		    "f0"
+		"tall"		    "480"
+		"scaleimage"	"1"
+		"image"			"replay/thumbnails/celshade"
+	}
 	"FullScreenBG"
 	{
 		"ControlName"								"Panel"
