@@ -33,16 +33,17 @@
 		"fieldName"		"EventTitleLabel"
 		"dropshadow"	"1"
 		"font"			"HudFontBiggerBold"
-		"xpos"			0
-		"ypos"			c100
+		"xpos"			cs-0.5
+		"ypos"			c-40
 		"zpos"			"3"
-		"wide"			"f"
-		"tall"			"25"
+		"wide"			"400"
+		"tall"			"45"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"center"
+		"textAlignment"	"south"
 		"labelText"		"A TEAM STOLE THE BALL"
 		fgcolor_override	"224 217 197 255"
+		"bgcolor_override"	"36 32 130 185"
 	}
 
 	"EventBonusLabel"
@@ -54,13 +55,14 @@
 		"xpos"			0
 		"ypos"			0
 		"zpos"			"3"
-		"wide"			"f"
+		"wide"			"400"
 		"tall"			"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"textAlignment"	"center"
 		"labelText"		""
 		fgcolor_override	"255 235 35 200"
+		"bgcolor_override"	"36 32 130 185"
 		pin_to_sibling			EventTitleLabel
 		pin_corner_to_sibling	6
 		pin_to_sibling_corner	4
@@ -75,13 +77,15 @@
 		"xpos"			0
 		"ypos"			0
 		"zpos"			"3"
-		"wide"			"f"
-		"tall"			"24"
+		"wide"			"400"
+		"tall"			"34"
 		"visible"		"1"
 		"enabled"		"1"
 		"textAlignment"	"center"
 		"labelText"		"A TEAM STOLE THE BALL"
 		fgcolor_override	"224 217 197 255"
+		"textinsety"		"-5"
+		"bgcolor_override"	"36 32 130 185"
 		pin_to_sibling			EventTitleLabel
 		pin_corner_to_sibling	4
 		pin_to_sibling_corner	6
@@ -287,7 +291,7 @@
 		"enabled"				"1"
 		"zpos"					"-400"
 		"xpos"					"cs-0.5"
-		"ypos"					"66"
+		"ypos"					"102"
 		"wide"					"150"
 		"tall"					"75"
 		"textAlignment"			"center"

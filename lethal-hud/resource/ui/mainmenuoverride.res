@@ -57,10 +57,10 @@
 		"xpos"            "10"
 		"ypos"            "rs1-10"
 		"zpos"				"3"
-		"wide"            "0" //32
-		"tall"            "0" //32
-		"visible"        "0" //1
-		"enabled"        "0" //1
+		"wide"            "32" //32
+		"tall"            "32" //32
+		"visible"        "1" //1
+		"enabled"        "1" //1
 		"textinsetx"    "25"
 		"use_proportional_insets" "1"
 		"font"            "MontserratBlack22"

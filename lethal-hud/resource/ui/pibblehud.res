@@ -5,7 +5,7 @@
 		"ControlName"		"EditablePanel"
 		"fieldName"			"ObjectiveStatusRobotDestruction"
 		"xpos"				"0"
-		"ypos"				"20"
+		"ypos"				"r165"
 		"zpos"				"9999"
 		"wide"				"f0"
 		"tall"				"480"
@@ -58,6 +58,22 @@
 		"image"			"replay/thumbnails/pibblehudstar"
 		"scaleImage"	"1"
 		"drawcolor" "TanLight"
+	}
+
+	"VSStarShadow"
+	{
+		"ControlName"	"ImagePanel"		
+		"fieldName"		"VSStarShadow"
+		"xpos"			"c-16"
+		"ypos"			"69"
+		"zpos"			"3"
+		"wide"			"32"
+		"tall"			"32"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/pibblehudstar"
+		"scaleImage"	"1"
+		"drawcolor" "0 0 0 255"
 	}
 	
 	"PlayingTo"

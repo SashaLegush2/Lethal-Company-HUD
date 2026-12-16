@@ -62,6 +62,21 @@
 		"scaleImage"	"1"
 		"drawcolor" "TanLight"
 	}
+	"VSStarShadow"
+	{
+		"ControlName"	"ImagePanel"		
+		"fieldName"		"VSStarShadow"
+		"xpos"			"c-17"
+		"ypos"			"55"
+		"zpos"			"3"
+		"wide"			"35"
+		"tall"			"36"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/pibblehudstar"
+		"scaleImage"	"1"
+		"drawcolor" "0 0 0 255"
+	}
 	"RedScore"
 	{
 		"ControlName"								"CExLabel"

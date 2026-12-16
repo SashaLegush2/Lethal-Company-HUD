@@ -18,7 +18,7 @@
 		"xpos"										"rs1-10"
 		"ypos"										"120"
 		"wide"										"110"
-		"tall"										"0"		//17
+		"tall"										"17"
 		"proportionaltoparent"						"1"
 		"paintborder"								"0"
 
