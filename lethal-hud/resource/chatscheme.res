@@ -229,7 +229,6 @@
 				"tall"										"20"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
-				"yres"										"1200 6000"
 				"antialias"									"1"
 			}
 		}
@@ -270,7 +269,6 @@
 				"name"										"ibm-font"
 				"tall"										"16"
 				"range"										"0x0000 0x017F"
-				"yres"										"1200 6000"
 				"antialias"									"1"
 			}
 		}

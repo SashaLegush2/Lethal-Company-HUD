@@ -23,7 +23,7 @@
 		"fieldName"									"ChatInputLine"
 		"xpos"										"5"
 		"ypos"										"rs1-2"
-		"wide"										"115"
+		"wide"										"90"
 		"tall"										"2"
 		"visible"									"1"
 		"enabled"									"1"
