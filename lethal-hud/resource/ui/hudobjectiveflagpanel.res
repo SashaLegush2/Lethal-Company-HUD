@@ -261,7 +261,7 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"PlayingTo"
-		"xpos"										"rs1-1"
+		"xpos"										"0"
 		"ypos"										"rs1"
 		"zpos"										"4"
 		"wide"										"f0"
@@ -270,7 +270,7 @@
 		"enabled"									"1"
 		"proportionaltoparent"						"1"
 		"labelText"									"#TF_PlayingTo"
-		"textAlignment"								"east"
+		"textAlignment"								"center"
 		"font"										"DefaultVerySmall"
 		"fgcolor"									"White"
 

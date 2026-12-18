@@ -478,11 +478,27 @@
 		"HudFontMedium"
 		{
 			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
-		}
+		}        
 		"HudFontMediumSecondary"
-		{
-			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
-		}
+        {
+            "1"
+            {
+                "name"        "ibm-font"
+                "tall"        "24"
+                "weight"    "500"
+                "yres"        "1 1199"
+                "additive"    "0"
+                "antialias" "1"
+            }
+            "2" // Misyl: Proportional
+            {
+                "name"        "ibm-font"
+                "tall"        "10"
+                "weight"    "500"
+                "additive"    "0"
+                "antialias" "1"
+            }
+        }
 		"HudFontMediumBold"
 		{
 			"1" { "name" "ibm-font" "tall" "24" "antialias" "1" }
