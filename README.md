@@ -1,4 +1,4 @@
-# Lethal-Company-HUD
+# Lethal-Company-HUD for PASS Fortress
 
 Become the greatest asset of Mann. Co with this hud!
 
