@@ -1,10 +1,6 @@
 # Lethal-Company-HUD
 
 Become the greatest asset of Mann. Co with this hud!
-# Changelog:
-
-31.08.2026
-*This will only work if the hud folder is named "lethal-hud"*
 
 # Credits
 
