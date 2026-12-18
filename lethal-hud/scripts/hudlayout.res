@@ -942,7 +942,7 @@
 		"enabled"									"1"
 		"xpos"										"cs-0.5"
 		"ypos"										"0"
-		"wide"										"72"
+		"wide"										"105"
 		"tall"										"25"
 	}
 	"HudStopWatch"
